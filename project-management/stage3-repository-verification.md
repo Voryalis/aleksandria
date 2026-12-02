@@ -58,7 +58,7 @@ The Stage 3 submission report needs selected light-theme screenshots or readable
 | Chapter map matches major actual headings | Checked |
 | Final Stage 3 resource versions | Corrected guide and test bank PDFs, their Markdown versions and corrected PPTX present; full chapter-to-resource comparison and video checks pending |
 | Actual final video playback/audio and game learner trial | Not re-tested |
-| Full local link/image and reference checks | Pending full snapshot inspection |
+| Local links and image paths in eight principal navigation/resource Markdown files | 203 relative links checked against the Git tree; anchors in the checked Markdown targets checked; no unresolved paths or anchors found. Other files and external URLs not fully audited. |
 | Complete rendered Markdown PDF matches source | Pending |
 | Public files free of private information and credentials | Full audit pending; do not add personal logs |
 | Extracted ZIP works independently and matches final commit | Pending |
