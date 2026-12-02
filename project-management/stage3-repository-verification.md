@@ -28,11 +28,11 @@ The mapping uses the supplied Stage 3 guide and slide index and the retained tes
 | [Chapter 4](../docs/04-case-study.md): digit preparation, prediction and evaluation | Handwritten-digit recognition; Activity C; Q46 | Slides 22–39 (digit preparation, prediction, evaluation) | Videos 01 and 02 |
 | [Additional reference](../docs/end-of-guide-information.md) | Glossary and review | Supplementary reference, not mapped slide-by-slide | Not selected as a separate video |
 
-Resource copies: [Final Study Guide](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf), [Final Test Bank](../guide/Aleksandria_Stage2_Test_Bank.pdf), [Final PPTX](../slides/ALEKSANDRIA_PPT_Stage3.pptx), [video guide](../videos/Aleksandria_Stage2_VideoGuide.md). The optional [game](../interactive-learning/python-game/README.md) reinforces data preparation, prediction and training.
+Resource copies: [Final Study Guide PDF](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf) · [Markdown](../guide/ALEKSANDRIA_Stage3_Study_Guide.md), [Final Test Bank PDF](../guide/ALEKSANDRIA_Stage3_Test_Bank.pdf) · [Markdown](../guide/ALEKSANDRIA_Stage3_Test_Bank.md), [Final PPTX](../slides/ALEKSANDRIA_PPT_Stage3.pptx), [video guide](../videos/Aleksandria_Stage2_VideoGuide.md). The optional [game](../interactive-learning/python-game/README.md) reinforces data preparation, prediction and training.
 
 ## Uploaded Stage 3 resource files
 
-Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. Superseded Stage 2 PDF/PPTX exports and the provisional slide outline are removed from the current learning tree; their original versions remain accessible in Git history. The older editable Study Guide Markdown is retained pending synchronization.
+Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. Superseded Stage 2 PDF/PPTX exports and the provisional slide outline are removed from the current learning tree; their original versions remain accessible in Git history. The Stage 3 guide Markdown is updated with the revised PDF content and Activity E. The Test Bank Markdown preserves all 46 verified questions and answers. The corrected Test Bank PDF has updated guide page references.
 
 ## Repository cleanup
 

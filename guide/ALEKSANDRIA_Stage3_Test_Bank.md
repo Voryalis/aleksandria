@@ -1,4 +1,4 @@
-# Stage 2 Test Bank
+# Stage 3 Test Bank
 
 **Big Data and Connectionist AI**
 
@@ -15,7 +15,7 @@ Check how well you can follow a digit from the lab archive to a model’s decisi
 | [Part C Open-ended questions](#part-c-open-ended-questions) | 6 | 40 |
 | **Total** | **46** | **80** |
 
-Use the [companion Study Guide](Aleksandria_Stage2_Study_Guide.md) to review topics after attempting the questions. The [explained answer key](#answer-key-true-or-false) follows Part C.
+Use the [companion Study Guide](ALEKSANDRIA_Stage3_Study_Guide.md) to review topics after attempting the questions. The [explained answer key](#answer-key-true-or-false) follows Part C.
 
 ## Part A True or False
 
@@ -23,85 +23,85 @@ Mark each statement True or False. Each correct response earns one point.
 
 **Q01**  A sensor stream can pose a velocity challenge even when each individual reading is small.
 
-*Guide* · [Big Data](Aleksandria_Stage2_Study_Guide.md#big-data)
+*Guide* · [Big Data](ALEKSANDRIA_Stage3_Study_Guide.md#big-data) (p. 4)
 
 **Q02**  A collection can contain structured tables alongside unstructured audio recordings.
 
-*Guide* · [Big Data](Aleksandria_Stage2_Study_Guide.md#big-data)
+*Guide* · [Big Data](ALEKSANDRIA_Stage3_Study_Guide.md#big-data) (p. 4)
 
 **Q03**  If a dataset is large enough, incorrect labels stop being a veracity concern.
 
-*Guide* · [Big Data](Aleksandria_Stage2_Study_Guide.md#big-data)
+*Guide* · [Big Data](ALEKSANDRIA_Stage3_Study_Guide.md#big-data) (p. 4)
 
 **Q04**  Batch processing handles every incoming record immediately on arrival.
 
-*Guide* · [Prepare the scan archive](Aleksandria_Stage2_Study_Guide.md#prepare-the-scan-archive)
+*Guide* · [Prepare the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#prepare-the-scan-archive) (p. 6)
 
 **Q05**  A missing digit label can always be replaced with zero without changing the meaning of the record.
 
-*Guide* · [Activity A Clean the scan archive](Aleksandria_Stage2_Study_Guide.md#activity-a-clean-the-scan-archive)
+*Guide* · [Activity A Clean the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#activity-a-clean-the-scan-archive) (p. 23)
 
 **Q06**  A record may pass a format check and still contain a plausible but incorrect value.
 
-*Guide* · [Prepare the scan archive](Aleksandria_Stage2_Study_Guide.md#prepare-the-scan-archive)
+*Guide* · [Prepare the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#prepare-the-scan-archive) (p. 6)
 
 **Q07**  A line chart can help show how a measurement changes over time.
 
-*Guide* · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence)
+*Guide* · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8)
 
 **Q08**  Changing the bias changes a neuron's weighted sum even when its inputs and weights stay fixed.
 
-*Guide* · [Artificial neurons](Aleksandria_Stage2_Study_Guide.md#artificial-neurons)
+*Guide* · [Artificial neurons](ALEKSANDRIA_Stage3_Study_Guide.md#artificial-neurons) (p. 13)
 
 **Q09**  A rule-based system must train a neural network before applying a human-written rule.
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction)
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14)
 
 **Q10**  ReLU turns a negative input into its positive magnitude.
 
-*Guide* · [Artificial neurons](Aleksandria_Stage2_Study_Guide.md#artificial-neurons)
+*Guide* · [Artificial neurons](ALEKSANDRIA_Stage3_Study_Guide.md#artificial-neurons) (p. 13)
 
 ## Part A Continued
 
 **Q11**  An MLP can only learn from input features that are statistically independent.
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction)
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14)
 
 **Q12**  A hidden layer can pass its computed values to the next layer.
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction)
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14)
 
 **Q13**  In the guide's digit example, the target label tells the training process which digit the image represents.
 
-*Guide* · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation)
+*Guide* · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16)
 
 **Q14**  A trained network can produce a prediction without updating its weights.
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent)
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17)
 
 **Q15**  The lab keeps one copy of a scan in training and a pixel-identical copy in the test set. Its performance on that test image measures how well it handles a scan it has never seen.
 
-*Guide* · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation) · [Activity A Clean the scan archive](Aleksandria_Stage2_Study_Guide.md#activity-a-clean-the-scan-archive)
+*Guide* · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16) · [Activity A Clean the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#activity-a-clean-the-scan-archive) (p. 23)
 
 **Q16**  For the same nonzero gradient, a larger positive learning rate produces a larger update magnitude in standard gradient descent.
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent)
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17)
 
 **Q17**  Processing one mini-batch always completes an epoch.
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent)
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17)
 
 **Q18**  Zero loss on the training set guarantees zero loss on unseen handwriting.
 
-*Guide* · [Read training and validation loss](Aleksandria_Stage2_Study_Guide.md#read-training-and-validation-loss)
+*Guide* · [Read training and validation loss](ALEKSANDRIA_Stage3_Study_Guide.md#read-training-and-validation-loss) (p. 18)
 
 **Q19**  Keeping extra personal information indefinitely follows data minimisation whenever the data is encrypted.
 
-*Guide* · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence)
+*Guide* · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8)
 
 **Q20**  A human reviewer can be given authority to correct an uncertain automated decision.
 
-*Guide* · [Two predictions for a checked 5](Aleksandria_Stage2_Study_Guide.md#two-predictions-for-a-checked-5)
+*Guide* · [Two predictions for a checked 5](ALEKSANDRIA_Stage3_Study_Guide.md#two-predictions-for-a-checked-5) (p. 21)
 
 ## Part B Multiple choice
 
@@ -114,7 +114,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Velocity
 - **D.** Veracity
 
-*Guide* · [Big Data](Aleksandria_Stage2_Study_Guide.md#big-data)
+*Guide* · [Big Data](ALEKSANDRIA_Stage3_Study_Guide.md#big-data) (p. 4)
 
 **Q22**  In Activity D, both runs use the same XOR points and settings. At epoch 12, A (no hidden layer) has training loss 0.523 and held-out loss 0.595. B (one layer of four tanh neurons) has training loss 0.110 and held-out loss 0.113. Which conclusion follows?
 
@@ -123,7 +123,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** B’s measured loss is its digit-recognition error rate.
 - **D.** A’s held-out loss was lower than B’s at epoch 12.
 
-*Guide* · [Playground offline worksheet](Aleksandria_Stage2_Study_Guide.md#playground-offline-worksheet) · [Activity D Compare two networks](Aleksandria_Stage2_Study_Guide.md#activity-d-compare-two-networks)
+*Guide* · [Playground offline worksheet](ALEKSANDRIA_Stage3_Study_Guide.md#playground-offline-worksheet) (p. 27) · [Activity D Compare two networks](ALEKSANDRIA_Stage3_Study_Guide.md#activity-d-compare-two-networks) (p. 26)
 
 **Q23**  A folder contains raw video, audio, and image files. How are the media contents typically classified?
 
@@ -132,7 +132,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Unstructured data
 - **D.** Relational tables
 
-*Guide* · [Big Data](Aleksandria_Stage2_Study_Guide.md#big-data)
+*Guide* · [Big Data](ALEKSANDRIA_Stage3_Study_Guide.md#big-data) (p. 4)
 
 **Q24**  Why do hidden layers often use nonlinear activations?
 
@@ -141,7 +141,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** They set the scale for the optimizer’s updates.
 - **D.** They determine how many labelled examples are in each batch.
 
-*Guide* · [Artificial neurons](Aleksandria_Stage2_Study_Guide.md#artificial-neurons)
+*Guide* · [Artificial neurons](ALEKSANDRIA_Stage3_Study_Guide.md#artificial-neurons) (p. 13)
 
 **Q25**  Which architecture commonly reuses small filters across a two-dimensional image to detect local features?
 
@@ -150,7 +150,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** An LSTM
 - **D.** A CNN
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction)
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14)
 
 ## Multiple choice Q26 to Q30
 
@@ -161,7 +161,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Evaluate the fixed model on fresh points held out from training and selection.
 - **D.** Add the held-out points to training before measuring their loss.
 
-*Guide* · [Playground offline worksheet](Aleksandria_Stage2_Study_Guide.md#playground-offline-worksheet) · [Activity D Compare two networks](Aleksandria_Stage2_Study_Guide.md#activity-d-compare-two-networks)
+*Guide* · [Playground offline worksheet](ALEKSANDRIA_Stage3_Study_Guide.md#playground-offline-worksheet) (p. 27) · [Activity D Compare two networks](ALEKSANDRIA_Stage3_Study_Guide.md#activity-d-compare-two-networks) (p. 26)
 
 **Q27**  For a scalar weight w, learning rate η, and loss gradient g, which is the standard gradient descent update?
 
@@ -170,7 +170,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** w_new = g − η × w_old
 - **D.** w_new = w_old − g ÷ η
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent)
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17)
 
 **Q28**  After several epochs, training loss keeps falling while validation loss rises. What is the most likely concern?
 
@@ -179,7 +179,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** The model may be overfitting the training data.
 - **D.** The model is generalising better at later epochs.
 
-*Guide* · [Read training and validation loss](Aleksandria_Stage2_Study_Guide.md#read-training-and-validation-loss)
+*Guide* · [Read training and validation loss](ALEKSANDRIA_Stage3_Study_Guide.md#read-training-and-validation-loss) (p. 18)
 
 **Q29**  Which split should be held aside until the team has finished choosing model settings?
 
@@ -188,7 +188,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Test set
 - **D.** Most recent training batch
 
-*Guide* · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation)
+*Guide* · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16)
 
 **Q30**  Daru’s program uses the explicit rule “flag a scan if its pixel count differs from 784.” Which approach does this illustrate?
 
@@ -197,7 +197,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Unsupervised clustering
 - **D.** Regression on labelled examples
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction)
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14)
 
 ## Multiple choice Q31 to Q35
 
@@ -208,7 +208,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Prescriptive
 - **D.** Diagnostic
 
-*Guide* · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence)
+*Guide* · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8)
 
 **Q32**  Two rows show the same scan ID, image, and label. How should the exact duplicate be handled before creating data splits?
 
@@ -217,7 +217,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Keep one copy and assign it to one split.
 - **D.** Give the second row a fresh ID and split the rows independently.
 
-*Guide* · [Activity A Clean the scan archive](Aleksandria_Stage2_Study_Guide.md#activity-a-clean-the-scan-archive)
+*Guide* · [Activity A Clean the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#activity-a-clean-the-scan-archive) (p. 23)
 
 **Q33**  An 8-bit grayscale pixel is 64. Approximately what value does it have after division by 255?
 
@@ -226,7 +226,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** 0.500
 - **D.** 0.749
 
-*Guide* · [Handwritten-digit recognition](Aleksandria_Stage2_Study_Guide.md#handwritten-digit-recognition)
+*Guide* · [Handwritten-digit recognition](ALEKSANDRIA_Stage3_Study_Guide.md#handwritten-digit-recognition) (p. 20)
 
 **Q34**  The checked label is 5. The classifier gives digit 3 probability 0.60, digit 5 probability 0.30, and the remaining digits 0.10 combined. Which prediction and target should the lab record?
 
@@ -235,7 +235,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Prediction 3, target 3
 - **D.** Prediction 3, target 5
 
-*Guide* · [Two predictions for a checked 5](Aleksandria_Stage2_Study_Guide.md#two-predictions-for-a-checked-5) · [Activity C Trace a digit prediction](Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction)
+*Guide* · [Two predictions for a checked 5](ALEKSANDRIA_Stage3_Study_Guide.md#two-predictions-for-a-checked-5) (p. 21) · [Activity C Trace a digit prediction](ALEKSANDRIA_Stage3_Study_Guide.md#activity-c-trace-a-digit-prediction) (p. 25)
 
 **Q35**  Which order describes one supervised training step?
 
@@ -244,7 +244,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Forward pass, parameter update, loss calculation, gradient calculation
 - **D.** Gradient calculation, parameter update, forward pass, loss calculation
 
-*Guide* · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation)
+*Guide* · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16)
 
 ## Multiple choice Q36 to Q40
 
@@ -255,7 +255,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** 0.16
 - **D.** 0.24
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent)
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17)
 
 **Q37**  A neuron uses inputs 1 and 2, weights 0.5 and −0.25, and bias 0.10. What is its ReLU output?
 
@@ -264,7 +264,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** 0.50
 - **D.** 0.10
 
-*Guide* · [Artificial neurons](Aleksandria_Stage2_Study_Guide.md#artificial-neurons) · [Activity B Calculate a neuron](Aleksandria_Stage2_Study_Guide.md#activity-b-calculate-a-neuron)
+*Guide* · [Artificial neurons](ALEKSANDRIA_Stage3_Study_Guide.md#artificial-neurons) (p. 13) · [Activity B Calculate a neuron](ALEKSANDRIA_Stage3_Study_Guide.md#activity-b-calculate-a-neuron) (p. 24)
 
 **Q38**  The lab wants to estimate performance on handwriting from people whose writing the model has never seen. Which split answers that question?
 
@@ -273,7 +273,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Keep one scan from each training writer in the test set.
 - **D.** Copy hard training scans into the test set.
 
-*Guide* · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation) · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence)
+*Guide* · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16) · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8)
 
 **Q39**  The lab’s parcel sorter predicts the last digit of a destination code with low confidence. Which action best supports meaningful human oversight?
 
@@ -282,7 +282,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Show the scan and prediction to an operator who can correct the route.
 - **D.** Use the most common destination as the default in uncertain cases.
 
-*Guide* · [Two predictions for a checked 5](Aleksandria_Stage2_Study_Guide.md#two-predictions-for-a-checked-5) · [Activity C Trace a digit prediction](Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction)
+*Guide* · [Two predictions for a checked 5](ALEKSANDRIA_Stage3_Study_Guide.md#two-predictions-for-a-checked-5) (p. 21) · [Activity C Trace a digit prediction](ALEKSANDRIA_Stage3_Study_Guide.md#activity-c-trace-a-digit-prediction) (p. 25)
 
 **Q40**  A handwriting dataset contains mainly samples from one writer. Which next step best addresses that gap?
 
@@ -291,7 +291,7 @@ Choose one best answer per item. Each correct response earns one point.
 - **C.** Remove every image the model currently misclassifies.
 - **D.** Increase the learning rate without changing the data.
 
-*Guide* · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence)
+*Guide* · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8)
 
 ## Part C Open-ended questions
 
@@ -299,29 +299,29 @@ Show your reasoning. Use a developed explanation, calculations or a labelled dia
 
 **Q41**  Daru’s sensor pipeline accepts readings between −50 °F and 150 °F, inclusive, then converts accepted values with C = (5/9) × (F − 32). Trace 77 °F and 170 °F. Explain how validation differs from transformation, and describe how you would investigate a plausible reading from a sensor suspected of drifting. Include one example of what the lab should record about an excluded reading.
 
-*Guide* · [Prepare the scan archive](Aleksandria_Stage2_Study_Guide.md#prepare-the-scan-archive) · 5 points
+*Guide* · [Prepare the scan archive](ALEKSANDRIA_Stage3_Study_Guide.md#prepare-the-scan-archive) (p. 6) · 5 points
 
 **Q42**  Kurisu tests a neuron with inputs (0.5, −0.8, 1.2), weights (0.4, 1.5, −0.5), and bias 0.20. Show the weighted products, sum and ReLU output. Find the bias that makes the sum zero and give one bias above and one below that threshold. Compute both outputs and explain the change.
 
-*Guide* · [Artificial neurons](Aleksandria_Stage2_Study_Guide.md#artificial-neurons) · [Activity B Calculate a neuron](Aleksandria_Stage2_Study_Guide.md#activity-b-calculate-a-neuron) · 5 points
+*Guide* · [Artificial neurons](ALEKSANDRIA_Stage3_Study_Guide.md#artificial-neurons) (p. 13) · [Activity B Calculate a neuron](ALEKSANDRIA_Stage3_Study_Guide.md#activity-b-calculate-a-neuron) (p. 24) · 5 points
 
 **Q43**  A weight is 0.65 and the learning rate is 0.05. Show the update for a supplied gradient of +0.30. Repeat from the same starting weight with −0.30. Explain the two directions, what a learning rate of 0.10 would do to the two step sizes, and what additional computation would tell you whether the next digit prediction is correct.
 
-*Guide* · [Gradient descent](Aleksandria_Stage2_Study_Guide.md#gradient-descent) · [Activity C Trace a digit prediction](Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction) · 5 points
+*Guide* · [Gradient descent](ALEKSANDRIA_Stage3_Study_Guide.md#gradient-descent) (p. 17) · [Activity C Trace a digit prediction](ALEKSANDRIA_Stage3_Study_Guide.md#activity-c-trace-a-digit-prediction) (p. 25) · 5 points
 
 ## Part C Continued
 
 **Q44**  The lab has two jobs: flag a scanner fault from eight fixed numerical readings, and recognise a digit from a 28 × 28 grid. Compare a dense MLP with a CNN and recommend a starting model for each. A dense layer has 16 units connected to all 784 pixels. A convolutional layer has eight 3 × 3 filters with one input channel. Ignoring biases, calculate the weight count of each specified layer. Explain weight sharing, why the counts alone cannot establish accuracy, and how you would compare two digit classifiers on new handwriting.
 
-*Guide* · [How layers make a prediction](Aleksandria_Stage2_Study_Guide.md#how-layers-make-a-prediction) · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation) · 10 points
+*Guide* · [How layers make a prediction](ALEKSANDRIA_Stage3_Study_Guide.md#how-layers-make-a-prediction) (p. 14) · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16) · 10 points
 
 **Q45**  The lab’s parcel model learns from old routing decisions. Historic records show that scans from one collection site were often mislabelled, and most training images came from another site. Explain how a clean-looking dataset can preserve those patterns. Propose one data minimisation measure, one way to disclose the system’s limits, and a review workflow for an uncertain or disputed route. State what the reviewer can inspect and change.
 
-*Guide* · [Read the evidence](Aleksandria_Stage2_Study_Guide.md#read-the-evidence) · [Two predictions for a checked 5](Aleksandria_Stage2_Study_Guide.md#two-predictions-for-a-checked-5) · 10 points
+*Guide* · [Read the evidence](ALEKSANDRIA_Stage3_Study_Guide.md#read-the-evidence) (p. 8) · [Two predictions for a checked 5](ALEKSANDRIA_Stage3_Study_Guide.md#two-predictions-for-a-checked-5) (p. 21) · 10 points
 
 **Q46**  A crop from a digit labelled 7 contains rows [255, 64] and [0, 128]. Flatten the crop in row order, divide by 255 and round to three decimals. The model assigns digit 1 probability 0.55 and digit 7 probability 0.45. Record the predicted digit and target. Explain what to do if the scan belongs to a held-out writer, and how to prevent duplicate scans and repeated writers from crossing splits.
 
-*Guide* · [Handwritten-digit recognition](Aleksandria_Stage2_Study_Guide.md#handwritten-digit-recognition) · [Training and evaluation](Aleksandria_Stage2_Study_Guide.md#training-and-evaluation) · 5 points
+*Guide* · [Handwritten-digit recognition](ALEKSANDRIA_Stage3_Study_Guide.md#handwritten-digit-recognition) (p. 20) · [Training and evaluation](ALEKSANDRIA_Stage3_Study_Guide.md#training-and-evaluation) (p. 16) · 5 points
 
 ## Answer key True or False
 
@@ -457,7 +457,7 @@ The vector is [1.000, 0.251, 0.000, 0.502]. The model predicts 1, while the chec
 
 Questions reference exact Study Guide headings. The guide lists sources for Big Data, neural networks, model evaluation and the recorded Playground results.
 
-- Team ALEKSANDRIA · [Stage 2 Study Guide](Aleksandria_Stage2_Study_Guide.md).
+- Team ALEKSANDRIA · [Stage 3 Study Guide](ALEKSANDRIA_Stage3_Study_Guide.md).
 - Daniel Smilkov and Shan Carter · [TensorFlow Playground](https://playground.tensorflow.org/). Q22 reports its recorded losses.
 - *Steins;Gate: Linear Bounded Phenogram* · [Rintaro Okabe sprite](https://www.spriters-resource.com/pc_computer/steinsgatelinearboundedphenogram/asset/153185/), archived by delta. Used here from the Operation World Line game. The artwork retains its original rights.
 - Rob Robinette · [Nixie Tube Clock](https://commons.wikimedia.org/wiki/File:Nixie_Tube_Clock.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Cropped and resized for the print and Word covers. The cropped photograph retains the same license.
