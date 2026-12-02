@@ -29,7 +29,7 @@ The professor's six Stage 2 assignments are distinct: **Markdown Content V2.0, S
 | S2-01 | **Markdown Content V2.0** — Grigory; QA Tamerlan | Introduction, four core chapters, module map, extra instructional material, diagrams, and references are present on `main`. Substantive Chapter 1–4 review entries appear in [QA log](qa-log.md). | Produce the self-contained ZIP defined below; verify PDF, report, all referenced assets, and commit snapshot; confirm Lexue receipt. | [#38](https://github.com/Voryalis/aleksandria/issues/38) |
 | S2-02 | **Study Guide V1.0** — Grigory; QA Tamerlan | [Study Guide v1.2 PDF](../guide/Aleksandria_Stage2_Study_Guide.pdf) and [Markdown](../guide/Aleksandria_Stage2_Study_Guide.md). Includes four structured activities and a verified two-run Playground worksheet. | Record a beginner trial and verify Lexue receipt. | [#39](https://github.com/Voryalis/aleksandria/issues/39) |
 | S2-03 | **Editable Test Bank** — Grigory; QA Tamerlan | The v1.2 bank has 20 True/False, 20 MCQ and 6 open-ended questions with explained answers. [Markdown working copy](../guide/Aleksandria_Stage2_Test_Bank.md). | A non-author attempts every item and records findings. Use the separate editable DOCX in the Lexue ZIP and verify receipt. | [#40](https://github.com/Voryalis/aleksandria/issues/40) |
-| S2-04 | **PPT Slides V1.0** — Arseniy; QA Tamerlan | [Editable PPTX](../slides/Aleksandria_Stage2_PPT_V1.pptx) and [PDF](../slides/Aleksandria_Stage2_PPT_V1.pdf) are on `main`. QA log reports 42 slides, presenter notes and a light theme. | Verify classroom rehearsal and final PPTX opening/notes; confirm direct Lexue upload and receipt. | [#41](https://github.com/Voryalis/aleksandria/issues/41) |
+| S2-04 | **PPT Slides V1.0** — Arseniy; QA Tamerlan | [Editable PPTX](../slides/Aleksandria_Stage2_PPT_V1.pptx) and the formerly linked PDF is no longer present on `main`. QA log reports 42 slides, presenter notes and a light theme. | Verify classroom rehearsal and final PPTX opening/notes; confirm direct Lexue upload and receipt. | [#41](https://github.com/Voryalis/aleksandria/issues/41) |
 | S2-05 | **Video Tutorial 01** — Mirad | MP4 available in [Drive video folder](https://drive.google.com/drive/folders/1HiRhWs-aYyQZ593uUMG1T8ILDS31R6ww); 33,368,414 bytes, below the 250 MB limit. QA log records full video review. | Drive filename currently ends in `.mp4.mp4`; clean the double extension for submission copy. Video background is dark despite the issue's light-theme instruction; document disposition. Lexue status is team-reported, not receipt-verified. | [#42](https://github.com/Voryalis/aleksandria/issues/42) |
 | S2-06 | **Video Tutorial 02** — Mirad | MP4 available in same Drive folder; 25,226,549 bytes, below limit. QA log records full video review. | Correct double `.mp4.mp4` filename in submission copy; confirm Lexue upload receipt. | [#43](https://github.com/Voryalis/aleksandria/issues/43) |
 | S2-07 | **Video Guide and scripts** — Mirad / Kamran | [Video Tutorial Guide](../videos/Aleksandria_Stage2_VideoGuide.md), storyboards and plan are on `main`. | Submit the guide as Word/PDF, including video metadata and detailed narration outlines; check external-link markup and final filenames, and confirm receipt. | [#44](https://github.com/Voryalis/aleksandria/issues/44) |
@@ -77,9 +77,9 @@ Upload **actual individual MP4s**, not a combined video ZIP or cloud link, each 
 - **Lexue assignment pages:** Six independently submitted Stage 2 assignment packages/files. File existence elsewhere does not constitute submission.
 - **Lexue Learning Center:** Update the existing team thread with project deliverables and access paths; **exclude personal logs**.
 
-## Stage 3 — separate, forthcoming work
+## Stage 3 — final delivery and verification
 
-Stage 3 is not a substitute for missing Stage 2 files. The selected mini-lecture direction is **“How Does a Neural Network Learn to Recognize a Handwritten Digit?”**. The relevant tracked work is:
+Stage 3 is not a substitute for missing Stage 2 files. The approved mini-lecture topic is **“How Does a Neural Network Learn to Recognize Voices?”**. The module retains handwritten-digit recognition as its central example. The relevant tracked work is:
 
 | Workstream | Owner | Issue |
 | --- | --- | --- |
@@ -91,6 +91,21 @@ Stage 3 is not a substitute for missing Stage 2 files. The selected mini-lecture
 | Rehearsal and presentation | Aleksandr and presenters | [#54](https://github.com/Voryalis/aleksandria/issues/54) |
 | Final teaching package and USB | Kamran | [#55](https://github.com/Voryalis/aleksandria/issues/55) |
 | Contribution, AI-use and feedback documentation | Kamran; all members | [#56](https://github.com/Voryalis/aleksandria/issues/56) |
+
+## Stage 3 final Markdown repository package
+
+See the [Stage 3 verification and mapping record](stage3-repository-verification.md) for the actual repository baseline and technical review.
+
+| Task | Lead / coordination | Status |
+| --- | --- | --- |
+| Final README and navigation | CIO | Revised on review branch; merge pending |
+| Final Markdown content and cross-resource consistency | Content and QA leads | Final Stage 3 files must be compared |
+| Final resource map | CIO with resource leads | Repository-copy mapping drafted; final exports not verified |
+| Final revision summary and evidence | CIO with all leads | Technical changes documented; substantive content evidence pending |
+| Complete source snapshot, PDF and Word/PDF report | CIO and CEO | Final package not verified |
+| Extracted-package testing and team approval | CIO, QA and all members | Not verified |
+
+Required package: `ALEKSANDRIA_Stage3_FinalMarkdown_Repository.zip`. Record the actual final snapshot commit after merging and final content updates. Do not equate issue closure with verified completion.
 
 ## Review record for this status update
 
