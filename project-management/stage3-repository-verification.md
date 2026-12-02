@@ -32,7 +32,11 @@ Resource copies: [Final Study Guide](../guide/ALEKSANDRIA_Study_Guide_3%20stage.
 
 ## Uploaded Stage 3 resource files
 
-Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. The original Stage 2 files remain in history and on the branch.
+Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. Superseded Stage 2 PDF/PPTX exports and the provisional slide outline are removed from the current learning tree; their original versions remain accessible in Git history. The older editable Study Guide Markdown is retained pending synchronization.
+
+## Repository cleanup
+
+Removed the superseded Stage 2 Study Guide PDF and PPTX, the provisional Stage 1 slide outline and the unrelated Ancient Greece presentation from the current tree. The [pre-cleanup baseline](https://github.com/Voryalis/aleksandria/tree/118a2afb962a20283127e8624995535790e14f35) retains them for development evidence. The final PPTX, guide PDF, test bank in both formats, core chapters and required supporting assets remain.
 
 ## Development evidence
 
