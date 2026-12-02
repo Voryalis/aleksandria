@@ -24,20 +24,20 @@ Learners should be able to:
 4. Explain prediction, loss, backpropagation, and optimizer updates at a beginner level.
 5. Distinguish training improvement from performance on held-out data.
 
-## Learning resources and available versions
+## Final learning resources — Stage 3
 
 | Resource | Location | Contents |
 | --- | --- | --- |
 | Shared Markdown content (repository copy) | [Module map](docs/chapters.md) | Introduction, four chapters, and additional learning material |
-| Study Guide v1.2 | [PDF](guide/Aleksandria_Stage2_Study_Guide.pdf) · [Markdown](guide/Aleksandria_Stage2_Study_Guide.md) | Four activities with worked answers, plus a glossary |
-| Test Bank v1.2 | [Markdown](guide/Aleksandria_Stage2_Test_Bank.md) | 20 true/false, 20 multiple-choice, and 6 open-ended questions with explained answers. The course ZIP includes the editable Word copy. |
-| PPT Slides | [PowerPoint](slides/Aleksandria_Stage2_PPT_V1.pptx) | Light-themed Operation World Line deck with 42 slides and presenter notes |
+| Final Study Guide — Stage 3 | [PDF](guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf) | 36 pages, expanded Big Data coverage, Activities A–E and review material |
+| Final Test Bank — Stage 3 package | [PDF](guide/Aleksandria_Stage2_Test_Bank.pdf) | 46 questions: 20 true/false, 20 multiple-choice and 6 open-ended; retained from Stage 2 |
+| Final PPT Slides — Stage 3 | [PowerPoint](slides/ALEKSANDRIA_PPT_Stage3.pptx) · [Slide index](slides/README.md) | Revised 43-slide teaching deck |
 | Video Tutorials | [Video Guide](videos/Aleksandria_Stage2_VideoGuide.md) · [Storyboards and video plan](videos/) | Two visual novel tutorials on preparing digit images and training a neural network. MP4s are stored in the [team video folder](https://drive.google.com/drive/folders/1HiRhWs-aYyQZ593uUMG1T8ILDS31R6ww) and submitted separately through Lexue. |
 | Operation World Line learning game | [Game and installation guide](interactive-learning/python-game/README.md) | Steins;Gate visual novel supplement with bundled art and a local Python launcher |
 | QA and project records | [Task tracker](project-management/task-list.md) · [QA log](project-management/qa-log.md) | Course deliverables, review findings, and submission checks |
 | References | [`references.md`](references.md) | Source list |
 
-In the Study Guide, Activity C traces a handwritten-digit prediction. Activity D compares two networks in TensorFlow Playground and includes an offline worksheet with recorded results. [Activity C](guide/Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction) · [Activity D](guide/Aleksandria_Stage2_Study_Guide.md#activity-d-compare-two-networks) · [Offline worksheet](guide/Aleksandria_Stage2_Study_Guide.md#playground-offline-worksheet)
+Use Activity C for digit prediction and Activity D for network comparison; consult the final Study Guide PDF for the current activity sequence. Earlier Stage 2 editable Markdown and slides are retained as historical versions, not the current learner route.
 
 ## Shared Markdown teaching sequence
 
@@ -138,7 +138,7 @@ See the [Stage 3 repository verification and resource map](project-management/st
 
 ### Known limitations
 
-- The publicly available guide, test bank, slides and video documentation retain their Stage 2 filenames. Their equivalence to the separately prepared Stage 3 deliverables has not been verified.
+- The final guide, test bank PDF and PPTX have been uploaded to the Stage 3 review branch. Some internal labels and the unchanged Test Bank filename still say Stage 2; the final package identifies their intended use. The original Stage 2 source copies are not the revised exports.
 - The video guide records the revision before voice recordings; final audio and export metadata require confirmation against the actual files.
 - An independent learner trial of the optional game has not been documented in the repository.
 - The submission ZIP, rendered module PDF and final report must be checked together against the frozen commit. GitHub does not establish Lexue submission status.
