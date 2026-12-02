@@ -6,6 +6,8 @@
 
 A library parcel marked **5** sets up both tutorials. The scanner guesses **3**, so the Future Gadget Lab traces what the model received and how a checked label can help a network learn. Watch Video 01 before Video 02. Both tutorials are intended for beginners and can be viewed offline.
 
+**Archive/version note:** This guide describes the 14 November exports, not a verified Stage 3 video release. The team video folder is [here](https://drive.google.com/drive/folders/1HiRhWs-aYyQZ593uUMG1T8ILDS31R6ww).
+
 ## Video collection
 
 | Video | MP4 filename | Duration | File size |
@@ -74,7 +76,9 @@ The probabilities and weight update are separate illustrations. The video suppli
 | 01 | Activity C, pp. 37-38, especially step 1 | [Chapter 4 §§4.2-4.3](../docs/04-case-study.md#42-meet-the-mnist-dataset) · MNIST and preparing the image | Slides 17 and 25-26 for image preparation. Slides 39-40 for the clipped parcel scan. |
 | 02 | Activity C, pp. 37-38, especially steps 2-3 and the held-out question | [Chapter 3 §§3.2-3.6](../docs/03-neural-networks-learning.md#32-a-prediction-is-not-the-correct-answer) · prediction through evaluation. [Chapter 4 §§4.4-4.7](../docs/04-case-study.md#44-how-the-network-makes-a-prediction) · digit case study. | Slides 28-29 and 31-34 for prediction, loss, training, and evaluation. |
 
-[Study Guide v1.1, Activity C](../guide/Big%20Data%20and%20Connectionist%20AI%20-%20Study%20Guide%20v1.1.pdf#page=37) · [Stage 2 slides, PDF](../slides/Aleksandria_Stage2_PPT_V1.pdf)
+[Available Study Guide, Activity C](../guide/Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction) · [Available Stage 2 slides, PPTX](../slides/Aleksandria_Stage2_PPT_V1.pptx)
+
+The page and slide references in the table describe the recorded Stage 2 revision. Check their numbering against any later exported versions.
 
 ### Follow-up practice
 
