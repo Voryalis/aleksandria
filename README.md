@@ -37,7 +37,7 @@ Learners should be able to:
 | QA and project records | [Task tracker](project-management/task-list.md) · [QA log](project-management/qa-log.md) | Course deliverables, review findings, and submission checks |
 | References | [`references.md`](references.md) | Source list |
 
-Use Activity C for digit prediction and Activity D for network comparison; consult the final Study Guide PDF for the current activity sequence. Earlier Stage 2 editable Markdown and slides are retained as historical versions, not the current learner route.
+Use Activity C for digit prediction and Activity D for network comparison; consult the final Study Guide PDF for the current activity sequence. The earlier Study Guide Markdown is retained as a historical editable source pending synchronization. Superseded slide and guide exports are available through [Git history](https://github.com/Voryalis/aleksandria/tree/118a2afb962a20283127e8624995535790e14f35), not the current learner route.
 
 ## Shared Markdown teaching sequence
 
