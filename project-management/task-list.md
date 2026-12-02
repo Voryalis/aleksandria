@@ -99,11 +99,22 @@ See the [Stage 3 verification and mapping record](stage3-repository-verification
 | Task | Lead / coordination | Status |
 | --- | --- | --- |
 | Final README and navigation | CIO | Revised on review branch; merge pending |
-| Final Markdown content and cross-resource consistency | Content and QA leads | Final Stage 3 files must be compared |
-| Final resource map | CIO with resource leads | Repository-copy mapping drafted; final exports not verified |
-| Final revision summary and evidence | CIO with all leads | Technical changes documented; substantive content evidence pending |
+| Final Markdown content and cross-resource consistency | Content and QA leads | Final guide and PPT supplied and inspected; Markdown reconciliation still required |
+| Final resource map | CIO with resource leads | Updated against supplied 36-page guide and 43-slide PPT; final videos not verified |
+| Final revision summary and evidence | CIO with all leads | Guide and PPT improvement summaries supplied; raw peer-review files not included in the supplied ZIPs |
 | Complete source snapshot, PDF and Word/PDF report | CIO and CEO | Final package not verified |
 | Extracted-package testing and team approval | CIO, QA and all members | Not verified |
+
+### Stage 3 deliverables inspected on 2 December 2026
+
+| Deliverable | Supplied evidence | Status / remaining checks |
+| --- | --- | --- |
+| Final Study Guide — Content Lead | `ALEKSANDRIA_Stage3_FinalStudyGuide_TestBank.zip`: `ALEKSANDRIA_Study_Guide_3 stage.pdf` (36 pages), improvement summary DOCX | Received; expanded Big Data coverage, chapter summaries and Activity E. Cover still says Stage 2 / v1.2. |
+| Test Bank — Content Lead | Same ZIP: `Aleksandria_Stage2_Test_Bank.pdf` (16 pages, 46 questions) | Received; improvement summary says bank unchanged. Editable Word copy absent from supplied ZIP; page references need checking against repaginated guide. |
+| Final PPT — Visual Design Lead | `ALEKSANDRIA_Stage3_FinalPPT.zip`: `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), PPT improvement summary DOCX | Received; slide text inspected. See [final slide index](../slides/README.md). Cover still says Stage 2. Final binary not yet in GitHub. |
+| Peer-review response | Both improvement summaries describe feedback and before/after changes; guide identifies PikaByte and teacher feedback | Revision evidence received; separate original peer-review document not present in the two ZIPs. |
+| Optional game | Revised source, tests, launchers, assets and background music in guide ZIP | Received; not executed in this review. Repository copy differs. |
+| Final videos | No Stage 3 MP4s supplied in these ZIPs | Pending verification |
 
 Required package: `ALEKSANDRIA_Stage3_FinalMarkdown_Repository.zip`. Record the actual final snapshot commit after merging and final content updates. Do not equate issue closure with verified completion.
 
