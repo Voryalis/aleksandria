@@ -2,7 +2,15 @@
 
 An educational project by **Team ALEKSANDRIA** for the university course *Foundations of Computer Science & AI*. We build connected, beginner-friendly teaching resources about Big Data, artificial neurons, neural networks, and learning from data.
 
-**Project stages** · Stage 1 planning and initial content → Stage 2 learning resources → [Stage 3 live mini-lecture](#collaboration-and-stage-3).
+**Stage 3 — final repository documentation | 2 December 2026**
+
+Stage 1 established the project scope and shared content; Stage 2 developed the learning resources; Stage 3 focuses on revisions, peer review, the live mini-lecture and final delivery. The repository retains the earlier versions in Git history. The links below point to the final Stage 3 repository resources; the assessed snapshot commit must be recorded in the submission report.
+
+## Start here
+
+This module is for university beginners with basic high-school mathematics and general computer literacy. No prior programming or machine-learning experience is required.
+
+Start with the [module introduction](docs/00-introduction.md), follow the [chapter map](docs/chapters.md), then use the Study Guide activities, tutorials and Test Bank below. Use the slides for classroom review and the optional game for additional practice.
 
 ## Learning goals
 
@@ -16,20 +24,20 @@ Learners should be able to:
 4. Explain prediction, loss, backpropagation, and optimizer updates at a beginner level.
 5. Distinguish training improvement from performance on held-out data.
 
-## Stage 2 learning resources
+## Final learning resources — Stage 3
 
 | Resource | Location | Contents |
 | --- | --- | --- |
-| Shared Markdown content V2 | [Module map](docs/chapters.md) | Introduction, four chapters, and additional learning material |
-| Study Guide v1.2 | [PDF](guide/Aleksandria_Stage2_Study_Guide.pdf) · [Markdown](guide/Aleksandria_Stage2_Study_Guide.md) | Four activities with worked answers, plus a glossary |
-| Test Bank v1.2 | [Markdown](guide/Aleksandria_Stage2_Test_Bank.md) | 20 true/false, 20 multiple-choice, and 6 open-ended questions with explained answers. The course ZIP includes the editable Word copy. |
-| PPT Slides | [PowerPoint](slides/Aleksandria_Stage2_PPT_V1.pptx) | Light-themed Operation World Line deck with 42 slides and presenter notes |
-| Video Tutorials | [Video Guide](videos/Aleksandria_Stage2_VideoGuide.md) · [Storyboards and video plan](videos/) | Two five-minute visual novel tutorials on preparing digit images and training a neural network. The course requires individual MP4 uploads to Lexue. |
+| Shared Markdown content (repository copy) | [Module map](docs/chapters.md) | Introduction, four chapters, and additional learning material |
+| Final Study Guide — Stage 3 | [PDF](guide/ALEKSANDRIA_Stage3_Study_Guide.pdf) · [Markdown](guide/ALEKSANDRIA_Stage3_Study_Guide.md) | 36 pages, expanded Big Data coverage, Activities A–E and review material |
+| Final Test Bank — Stage 3 package | [PDF](guide/ALEKSANDRIA_Stage3_Test_Bank.pdf) · [Markdown](guide/ALEKSANDRIA_Stage3_Test_Bank.md) | 46 questions: 20 true/false, 20 multiple-choice and 6 open-ended; retained from Stage 2 |
+| Final PPT Slides — Stage 3 | [PowerPoint](slides/ALEKSANDRIA_PPT_Stage3.pptx) · [Slide index](slides/README.md) | Revised 43-slide teaching deck |
+| Video Tutorials | [Video Guide](videos/Aleksandria_Stage2_VideoGuide.md) · [Storyboards and video plan](videos/) | Two visual novel tutorials on preparing digit images and training a neural network. MP4s are stored in the [team video folder](https://drive.google.com/drive/folders/1HiRhWs-aYyQZ593uUMG1T8ILDS31R6ww) for separate submission through Lexue. |
 | Operation World Line learning game | [Game and installation guide](interactive-learning/python-game/README.md) | Steins;Gate visual novel supplement with bundled art and a local Python launcher |
 | QA and project records | [Task tracker](project-management/task-list.md) · [QA log](project-management/qa-log.md) | Course deliverables, review findings, and submission checks |
 | References | [`references.md`](references.md) | Source list |
 
-In the Study Guide, Activity C traces a handwritten-digit prediction. Activity D compares two networks in TensorFlow Playground and includes an offline worksheet with recorded results. [Activity C](guide/Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction) · [Activity D](guide/Aleksandria_Stage2_Study_Guide.md#activity-d-compare-two-networks) · [Offline worksheet](guide/Aleksandria_Stage2_Study_Guide.md#playground-offline-worksheet)
+Use Activity C for digit prediction and Activity D for network comparison; consult the final Study Guide PDF for the current activity sequence. The Stage 3 Study Guide and Test Bank are available in PDF and Markdown; the guide Markdown includes the expanded content and Activity E. Superseded slide and guide exports are available through [Git history](https://github.com/Voryalis/aleksandria/tree/118a2afb962a20283127e8624995535790e14f35), not the current learner route.
 
 ## Shared Markdown teaching sequence
 
@@ -78,7 +86,7 @@ cd interactive-learning/python-game
 python3 -m unittest -v test_game.py
 ```
 
-The three Python tests passed locally. Automated Chromium playthroughs covered the prologue, phone, backlog, all four missions, scoring, reset, replay, and summary downloads at desktop and phone widths. An independent learner trial remains pending.
+The earlier game verification record reports that three Python tests passed locally. That record also reports that automated Chromium playthroughs covered the prologue, phone, backlog, all four missions, scoring, reset, replay, and summary downloads at desktop and phone widths. An independent learner trial remains pending.
 
 The neuron exercise calculates updates for one synthetic example. Evaluation on unseen data is required to measure model accuracy. The [game README](interactive-learning/python-game/README.md) documents the mathematics, artwork sources, font licenses, and AI assistance.
 
@@ -118,8 +126,21 @@ The neuron exercise calculates updates for one synthetic example. Evaluation on 
   [asset credits and license notices](LICENSE-CONTENT.md#third-party-material)
   for the Steins;Gate artwork and music, fonts, and Wikimedia Commons images.
 
-## Collaboration and Stage 3
+## Stage 3 and final submission
 
 The team coordinates work through issues, branches, and pull requests. [GitHub Issues](https://github.com/Voryalis/aleksandria/issues) · [Team Google Drive](https://drive.google.com/drive/folders/1Itr4fr4STo3VSAMMnOjuk-1wPruCGBS3)
 
-The professor approved **“How Does a Neural Network Learn to Recognize Voices?”** for the Stage 3 live mini-lecture. The lesson will use labelled audio examples to explain how a neural network identifies a speaker. [Stage 3 coordination](https://github.com/Voryalis/aleksandria/issues/49)
+The approved Stage 3 mini-lecture topic is **“How Does a Neural Network Learn to Recognize Voices?”** — a separate application of connectionist learning using labelled audio examples. Handwritten-digit recognition remains the recurring example in the full module. [Stage 3 coordination](https://github.com/Voryalis/aleksandria/issues/49).
+
+The final Markdown assignment package is `ALEKSANDRIA_Stage3_FinalMarkdown_Repository.zip`. It requires the complete source snapshot and assets, a readable full-content PDF, and a Word/PDF submission report identifying the snapshot date and actual commit, revisions, resource mapping, collaboration evidence, contributions and verification results. The separate guide/test bank, PPT and video assignments retain their own required files.
+
+See the [Stage 3 repository verification and resource map](project-management/stage3-repository-verification.md) for the current technical checks and remaining evidence.
+
+### Known limitations
+
+- The final Stage 3 Study Guide and Test Bank (PDF and Markdown) and corrected 43-slide PPTX are present. Their PDF and slide text has been checked for legacy Stage 2 labels; the final binary versions match the corrected files by Git blob hash. Full instructional consistency and classroom playback still require final team review.
+- The video guide records the revision before voice recordings; final audio and export metadata require confirmation against the actual files.
+- An independent learner trial of the optional game has not been documented in the repository.
+- The submission ZIP, rendered module PDF and final report must be checked together against the frozen commit. GitHub does not establish Lexue submission status.
+- Personal logs and private assessment evidence are kept outside the public learning repository.
+

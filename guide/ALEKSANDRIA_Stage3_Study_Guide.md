@@ -1,4 +1,4 @@
-# Stage 2 Study Guide
+# Stage 3 Study Guide
 
 **Big Data and Connectionist AI**
 
@@ -10,22 +10,56 @@ A handwritten 5 enters the Future Gadget Lab. The scanner calls it a 3. Follow t
 
 **Audience** · University beginners studying Foundations of Computer Science & AI
 
+## Introduction
+
+**Big Data and Connectionist AI**
+
+### Target audience
+
+This Study Guide is designed for university beginners studying Foundations of Computer Science and AI. It follows a handwritten digit from the scan archive through a neural network to evaluation, using the Operation World Line parcel scenario to connect the technical steps.
+
+### Learning goals
+
+After working through the guide, learners should be able to: describe the five Vs of Big Data and judge whether records are suitable for a task; outline Big Data technologies and pipeline stages and choose between batch and stream processing; choose a suitable chart and spot a misleading one; describe Big Data use cases; explain privacy, consent, anonymisation and fairness concerns; calculate a neuron’s weighted sum and activation and explain the role of layers; distinguish training, validation and test data and describe loss, gradient descent and generalisation; prepare a 28 × 28 digit image as numerical input and interpret a prediction, checked target and evaluation outcome.
+
+### Prerequisites
+
+Use basic arithmetic, decimals and simple algebra. Be comfortable multiplying and adding numbers and reading simple tables. Paper and a calculator are useful for Activities A–C and E. Activity D can be completed in a browser or with the printed offline worksheet.
+
+### How to use the materials
+
+Read the four chapters in order: each builds on the previous one, from data quality and Big Data practice to model structure, training and a complete digit-recognition workflow. Pause at each Quick check and try to answer before reading its explanation. Complete Activities A–E after the chapters, record your reasoning, and then compare it with the worked answers. Use the glossary when a term is unfamiliar and the learning resources for optional practice. Activity D includes an offline route if the browser demo is unavailable.
+
+### Where the Big Data topics are covered
+
+| Topic | What it covers | PDF page |
+|---|---|---:|
+| [Introduction](#big-data) | Five Vs, structured, semi-structured and unstructured data | 4 |
+| [Technologies](#big-data-technologies) | Distributed storage, NoSQL, warehouse, lake, Spark, Kafka, cloud | 5 |
+| [Processing and analytics](#prepare-the-scan-archive) | Archive preparation, pipelines, ETL/ELT, batch and stream, analysis types | 6–8 |
+| [Analysis and visualisation](#analysis-and-visualisation) | Summary measures, choosing charts, misleading charts | 9 |
+| [Use cases](#big-data-use-cases) | Healthcare, finance, retail, logistics, cities, and the lab case | 10 |
+| [Ethics and privacy](#ethics-and-privacy) | Privacy principles, anonymisation, fairness, human review | 8, 11 |
+| [Practice](#activity-a-clean-the-scan-archive) | Activity A (clean the archive), Activity E (plan a pipeline) | 23, 28 |
+
+**Study route** · Data quality → Big Data technologies and pipelines → analysis, use cases and ethics → neuron calculations → training and evaluation → digit recognition. The activities revisit these stages in practical form.
+
 ## Start here
 
-The guide follows one digit from raw scan to evaluation. Work through the chapters in order, then try the four activities before opening the worked answers.
+The guide follows one digit from raw scan to evaluation. Work through the chapters in order, then try the five activities before opening the worked answers.
 
-| Where to go | What you will do |
-|---|---|
-| [01 Big Data](#big-data) | Describe the five Vs and decide which records are usable. |
-| [02 Artificial neurons](#artificial-neurons) | Calculate a neuron's output and trace a layered network. |
-| [03 Training and evaluation](#training-and-evaluation) | Explain loss, one weight update and evaluation on unseen data. |
-| [04 Handwritten-digit recognition](#handwritten-digit-recognition) | Turn a scan into numbers and explain both prediction outcomes. |
-| [Activities A–D](#activity-a-clean-the-scan-archive) | Clean, calculate, trace and test a network. |
-| [Worked answers](#worked-answers-for-a-and-b) | Check your reasoning against the solutions. |
-| [Learning resources](#learning-resources) | Extend the lesson with short reading and practice tasks. |
-| [Glossary](#glossary-a-to-l) and [references](#references-and-image-credits) | Look up terminology and source material. |
+| Where to go | What you will do | PDF page |
+|---|---|---:|
+| [01 Big Data](#big-data) | Describe the five Vs, technologies, pipelines, analysis, use cases and ethics. | 4 |
+| [02 Artificial neurons](#artificial-neurons) | Calculate a neuron's output and trace a layered network. | 13 |
+| [03 Training and evaluation](#training-and-evaluation) | Explain loss, one weight update and evaluation on unseen data. | 16 |
+| [04 Handwritten-digit recognition](#handwritten-digit-recognition) | Turn a scan into numbers and explain both prediction outcomes. | 20 |
+| [Activities A–E](#activity-a-clean-the-scan-archive) | Clean, calculate, trace, test a network and plan a Big Data pipeline. | 23 |
+| [Worked answers](#worked-answers-for-a-and-b) | Check your reasoning against the solutions. | 29 |
+| [Learning resources](#learning-resources) | Extend the lesson with short reading and practice tasks. | 32 |
+| [Glossary](#glossary-a-to-l) and [references](#references-and-image-credits) | Look up terminology and source material. | 33–36 |
 
-**Before you start** · Use basic arithmetic, decimals and simple algebra. Have paper and a calculator for Activities A–C. Activity D uses a browser or the printed results. The story uses characters and locations from Steins;Gate. Every task supplies its own technical context.
+**Before you start** · Use basic arithmetic, decimals and simple algebra. Have paper and a calculator for Activities A–C and E. Activity D uses a browser or the printed results. The story uses characters and locations from Steins;Gate. Every task supplies its own technical context.
 
 ### Team ALEKSANDRIA
 
@@ -63,6 +97,30 @@ Big Data describes data whose scale, speed or complexity calls for different way
 
 [Source · IBM, What is Big Data?](https://www.ibm.com/think/topics/big-data)
 
+## Big Data technologies
+
+Daru's archive has outgrown one laptop. Big Data technologies spread storage and computation across many machines, or rent them from a cloud provider, so that growing volume, velocity and variety can still be handled. No single product solves all five Vs, so choose each tool for the job it must do.
+
+| Need | Technology idea | Examples | In the lab |
+|---|---|---|---|
+| Store very large files | Distributed file system: files are split into blocks and copies are kept on several machines. | HDFS, cloud object storage | Millions of raw scans survive the failure of one machine. |
+| Store flexible, fast-changing records | NoSQL database: key-value, document, wide-column or graph models instead of fixed tables. | Redis, MongoDB, Cassandra, Neo4j | JSON device logs with optional error fields. |
+| Answer reporting questions | Data warehouse: cleaned, structured tables. Structure is applied when data are loaded (schema on write). | BigQuery, Snowflake, Amazon Redshift | Clip rate by scanner and day. |
+| Keep raw data in any format | Data lake: store first, apply structure when data are read (schema on read). | Object storage with open file formats such as Parquet | Raw images, logs and operator notes. |
+| Process huge data in parallel | Split the work, run the pieces on many machines and combine the partial results. | Hadoop MapReduce, Apache Spark | Summarise last night's scans (batch). |
+| React to events as they arrive | Event streaming: producers publish events to a log and consumers process them continuously. | Apache Kafka, Apache Flink | Clip alert while the parcel is still at the scanner. |
+| Rent capacity | Cloud computing: pay for storage and machines as you use them. | AWS, Microsoft Azure, Google Cloud | Add machines for a busy season, release them afterwards. |
+
+### Three ideas to remember
+
+- **Scale out.** Add many ordinary machines instead of one huge one. The price is coordination: the system must handle copies, failures and slow machines.
+- **Match the store to the question.** A warehouse gives consistent answers to known questions. A lake keeps options open but needs documentation, or it turns into an unusable “data swamp”.
+- **Tools change, jobs stay.** Name the job first (store, process, stream or serve), then pick a tool for it.
+
+> **Quick check** · The lab wants to keep every raw scan image, in whatever format the scanner produces, for later reprocessing. Does a warehouse or a lake fit better? **Answer** · A data lake. It keeps raw files as they arrive and applies structure when they are read. A warehouse suits cleaned, structured tables for reporting.
+
+Sources · Apache Hadoop HDFS · Apache Spark · Apache Kafka
+
 ## Prepare the scan archive
 
 The lab needs images of the expected size, independently checked labels and a clear record of how it handled exceptions. Use these checks before splitting the data.
@@ -84,6 +142,45 @@ Validation can catch a label of 12. It cannot establish that a plausible 5 is co
 
 Try [Activity A](#activity-a-clean-the-scan-archive) before reading the solution.
 
+## Pipelines and analytics
+
+Processing is rarely one step. Records move through a pipeline, and every stage can fail, slow down or change the data. Analytics sits near the end, so it can only be as good as the stages before it.
+
+| Stage | Job |
+|---|---|
+| 01 Ingest | Collect scans, events and logs |
+| 02 Store | Keep raw and prepared data |
+| 03 Process | Validate, clean, transform |
+| 04 Analyse | Summarise, model, test |
+| 05 Serve | Dashboards, alerts, reports |
+
+### ETL or ELT?
+
+ETL (extract, transform, load) cleans and reshapes records before they are stored, as a warehouse expects. ELT (extract, load, transform) lands the raw data first and transforms it inside the platform when needed. The lab does both: a scan row is validated before it enters the training table, while the untouched original stays in the archive so the team can reprocess it if the rules change.
+
+### Batch or stream?
+
+| | Batch | Stream |
+|---|---|---|
+| Handles | Large stored sets on a schedule | Events one by one, or in small time windows, as they arrive |
+| Typical delay | Minutes to hours | Milliseconds to seconds |
+| Good for | Reports, audits, model retraining | Alerts, fraud checks, live monitoring |
+| Main difficulty | Results arrive late | Late, duplicate or out-of-order events |
+| Lab example | Yesterday's clip summary | Clip alert at the scanner |
+
+Many systems use both: a stream raises the urgent alert, and a nightly batch job recomputes accurate totals once late events have arrived.
+
+### Monitor the pipeline
+
+- **Freshness.** Did the data arrive when expected?
+- **Completeness.** Is the row count close to the usual volume, and are key fields filled?
+- **Validity.** Do types, ranges and shapes still follow the agreed rules?
+- **Drift.** Has a source changed its format, units or typical values?
+
+Descriptive and diagnostic analysis often run on batch data. Predictive analysis needs a trained model (Chapters 2–4). Prescriptive analysis adds rules and the cost of each error, as in the lab's review threshold.
+
+> **Quick check** · Last night's batch loaded zero rows from scanner C, yet no job reported an error. Which check would have raised the alarm? **Answer** · A completeness check comparing the row count with scanner C's usual volume.
+
 ## Read the evidence
 
 Collect across the writers, writing styles and scan conditions the model should handle. A thousand scans from one writer give a narrow sample even when every row is valid. If the question is how the model performs on new writers, reserve whole writers for evaluation and examine errors across relevant conditions.
@@ -104,6 +201,124 @@ Keep only data needed for the task. A writer ID can help keep each writer's scan
 > **Quick check** · Scanner A clips 4 of 20 images and scanner B clips 8 of 100. Which clips a larger share? **Answer** · A clips 20%. B clips 8%. The counts alone put them in the opposite order.
 
 [Source · NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
+## Analysis and visualisation
+
+Kurisu receives a dashboard and must decide whether to trust it. Analysis turns records into measures and visualisation turns measures into a picture. Either can mislead.
+
+### Summarise before you plot
+
+| Measure | What it tells you | Watch out for |
+|---|---|---|
+| Mean | Sum divided by count | One extreme value can pull it far from the typical case. |
+| Median | Middle value when sorted | Hides how large the extremes are. |
+| Rate or share | Count divided by total | Needed when groups differ in size. |
+| Correlation | How two numbers move together, from −1 to +1 | It does not show that one causes the other. |
+
+**Worked example.** Five parcels waited 2, 3, 3, 4 and 48 seconds. The mean is 60 ÷ 5 = 12 s, but the median is 3 s. The single 48 s parcel pulls the mean far above the typical case, so report both and investigate that parcel.
+
+### Match the chart to the question
+
+| Question | Chart | Scan example |
+|---|---|---|
+| How does it change over time? | Line chart | Clip rate per day |
+| How do groups compare? | Bar chart | Clip rate by scanner |
+| How are values spread? | Histogram | Time taken to handle each scan |
+| Are two numbers related? | Scatter plot | Image darkness against misread rate |
+| How do two categories combine? | Heatmap | Confusion matrix of checked and predicted digits |
+| What needs watching now? | Dashboard | Live alerts and rescan queue |
+
+### Charts that mislead
+
+- A bar chart whose axis does not start at zero.
+- Counts compared across groups of different size. Compare rates, as in the scanner A and B check on page 8.
+- A time window chosen to hide or exaggerate a trend, or missing units, labels and source.
+- A summary that hides the shape. Anscombe's quartet (1973) has four datasets with almost identical mean, spread and correlation but very different plots, so look at the data.
+
+> **Quick check** · A bar chart shows two scanners' weekly rescans as 96 and 99, but its vertical axis starts at 95. Why does it mislead? **Answer** · Bar length should encode the value from zero. With the baseline at 95 the second bar is 4 units tall and the first only 1, so it looks four times as large although the values differ by about 3%.
+
+Common tools: spreadsheets, Python (pandas, matplotlib), R, and business intelligence tools such as Tableau or Power BI.
+
+## Big Data use cases
+
+Every field below asks the questions the scan lab asks: how much data, how fast, how trustworthy, and what decision it should support. The last column is the cost of getting it wrong.
+
+| Sector | Typical data | Hardest Vs | Decision supported | Risk to manage |
+|---|---|---|---|---|
+| Healthcare | Medical images, patient records, wearable sensor readings | Variety, Veracity | Earlier detection, treatment planning, resource planning | Very sensitive personal data. Wrong or missing labels. |
+| Finance | Card payments, account logs | Velocity, Volume | Flag likely fraud within moments | False alarms block honest customers. Missed fraud costs money. |
+| Retail and media | Purchases, clicks, viewing history | Volume, Variety | Recommendations, demand forecasts, stock planning | Intrusive profiling. Recommendations that feed on themselves. |
+| Transport and logistics | GPS traces, sensor and scan events | Velocity, Variety | Route planning, delay prediction, parcel routing | Sensor gaps. Late or out-of-order events. |
+| Cities and utilities | Traffic sensors, smart meters, open data | Volume, Veracity | Congestion control, energy demand planning | Surveillance concerns. Areas with poor sensor coverage. |
+
+### How to read a use case
+
+- Which decision does the analysis support, and who acts on it?
+- Which V is hardest, and does that call for batch or stream processing?
+- Is it descriptive, diagnostic, predictive or prescriptive analysis?
+- What does a wrong answer cost, and who bears the cost?
+
+### Worked example: a card payment
+
+A payment must be approved or blocked within about a second, so velocity is the hardest V and stream processing is needed. A false alarm blocks a good customer and a miss costs money, so many systems ask for a further check when the model is unsure, much like the lab's rule that sends a parcel to an operator when the top probability is below 0.80.
+
+**The lab as a use case.** Scanner events arrive as a stream, nightly summaries run as a batch, images and logs differ in format, and a wrong digit sends a parcel the wrong way. Each idea in this chapter appears at small scale.
+
+> **Quick check** · A hospital stores scans, notes and wearable readings. Its main worry is that some diagnosis labels are wrong. Which V is under pressure? **Answer** · Veracity. A well-formed record can still hold the wrong value. Variety is present too, but the stated worry is trust in the data.
+
+Further reading · [IBM, What is Big Data?](https://www.ibm.com/think/topics/big-data)
+
+## Ethics and privacy
+
+Data about people can affect jobs, health, prices and safety. Ethical Big Data work asks not only “can we?” but “should we, and who is affected?”
+
+### Privacy principles
+
+| Principle | In practice | In the lab |
+|---|---|---|
+| Lawful, fair, transparent | Have a legal basis, such as consent, and tell people what is collected and why. | Writers are told their scans train a digit classifier. |
+| Purpose limitation | Use data only for the stated purpose. | Training scans are not reused to track writers. |
+| Data minimisation | Collect and keep only what the task needs. | A writer ID replaces the writer's name. |
+| Accuracy | Keep data correct and fix known errors. | Check labels against the original scans. |
+| Storage limitation | Delete data when they are no longer needed. | A documented retention period. |
+| Security and accountability | Protect data and record who is responsible. | Limit access to originals and keep the log. |
+
+### Anonymised or only pseudonymised?
+
+Pseudonymisation replaces direct identifiers, such as a name, with a code. Anyone holding the key table, or able to combine other fields, can re-identify people, so the data remain personal data.
+
+Anonymisation removes that link so people can no longer reasonably be identified. It is hard to achieve, because ordinary fields in combination (postcode, birth year, even handwriting style) can single someone out.
+
+### Fairness and accountability
+
+- **Look for bias at the source.** Unrepresentative samples, wrong labels and historical patterns can all be learned by a model.
+- **Check groups, not only averages.** An overall accuracy of 96% can hide 98% for most writers and 91% for a smaller group.
+- **Explain limits.** Say what the system is for, what data it used and where it is weak.
+- **Keep a human in the loop** for uncertain or consequential decisions, with the evidence and authority to correct them (Chapter 4).
+
+Laws differ by country. The EU General Data Protection Regulation (GDPR) is a widely cited example. It gives people rights to access and correct their data and, in some cases, to have it erased. This guide is learning material, not legal advice.
+
+> **Quick check** · A table replaces each writer's name with a code, but a separate file maps codes back to names. Is the table anonymous? **Answer** · No. It is pseudonymised. The mapping file allows re-identification, so it needs protection and the data are still treated as personal.
+
+Sources · GDPR, Regulation (EU) 2016/679 · [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
+### Chapter 1 summary
+
+This chapter explains why data scale, arrival rate, format, trustworthiness and usefulness matter before a model is built. It introduces the five Vs and the main data formats, surveys the technologies that store, move and process large data, and follows records through a pipeline from validation and cleaning to batch and stream processing. It then covers analysis and visualisation, from summary measures to chart choice and misleading charts, looks at use cases in several sectors, and closes with privacy, anonymisation, fairness and accountability.
+
+**Key takeaways**
+
+- A usable dataset needs more than a large number of records: labels, formats and image quality must be checked, and duplicate or uncertain records need a documented decision.
+- Technologies are chosen for the job they do: store, process, stream or serve. Warehouses suit structured reporting and lakes suit raw data in many formats.
+- Batch processing suits scheduled reports and stream processing suits urgent alerts. Many systems use both, and monitoring keeps the pipeline trustworthy.
+- A measure or chart can mislead as easily as it can inform. Check the measure, the baseline and the comparison group, and compare rates when group sizes differ.
+- Use cases differ by sector, but each asks which V is hardest and what a wrong answer costs.
+- Personal information should be minimised, protected and used for a stated purpose. Pseudonymised data are not automatically anonymous, and fairness needs checking by group.
+- The data should represent the writers and scan conditions relevant to the intended evaluation.
+
+These checks establish the evidence that later chapters use to train and evaluate a network.
+
+**Connection to the learning sequence** · This chapter establishes the quality, scale and responsible handling of the records used by the model.
 
 ## Artificial neurons
 
@@ -140,6 +355,10 @@ The input layer supplies features. Hidden layers transform them and pass their a
 **Optional comparisons** · RNNs process sequences using information from earlier steps. LSTMs use gates to regulate that information. Diffusion models learn to generate data through a denoising process. The activities in this guide use dense networks and a digit-classification example.
 
 [Sources · Google Neural Networks](https://developers.google.com/machine-learning/crash-course/neural-networks) · [Connectionism](https://plato.stanford.edu/entries/connectionism/) · [LSTM](https://doi.org/10.1162/neco.1997.9.8.1735) · [Diffusion](https://arxiv.org/abs/2006.11239)
+
+### Chapter 2 summary
+
+This chapter moves from prepared data to the calculations inside a connectionist model. It shows how inputs are multiplied by weights, combined with a bias and passed through an activation function. The ReLU examples demonstrate how a bias can move a weighted sum above or below zero. The chapter then explains input, hidden and output layers, the role of nonlinear activations, and the different starting points offered by dense multilayer perceptrons and convolutional neural networks.
 
 ## Training and evaluation
 
@@ -204,6 +423,10 @@ Generalisation means working on new examples under the intended conditions. In t
 
 [Source · Google, Overfitting](https://developers.google.com/machine-learning/crash-course/overfitting/overfitting)
 
+### Chapter 3 summary
+
+This chapter describes supervised learning as a repeated process: a forward pass produces scores, a loss compares them with the target, backpropagation calculates gradients, and an optimizer updates parameters. It distinguishes training, validation and test splits, explains the basic gradient-descent update, and defines mini-batches, epochs and inference. It also uses training and validation loss to introduce generalisation and overfitting, and explains why accuracy and loss provide different information.
+
 ## Handwritten-digit recognition
 
 MNIST contains 70,000 labelled grayscale digit images of 28 × 28 pixels. Its published split is 60,000 training images and 10,000 test images. When developing a model, take a validation subset from the training portion and reserve the published test portion for final evaluation.
@@ -244,6 +467,12 @@ For a **training** image, the loss can lead to gradients and an update. For a **
 In a parcel routing workflow, use a documented escalation rule. The lab's sample policy sends a case to an operator when the highest probability is below 0.80. Case A is flagged because 0.60 is below the threshold. The operator should see the scan, check the destination and have authority to correct or escalate the route. Validate any real threshold using the costs and rates of both kinds of error.
 
 [Practice · Activity C](#activity-c-trace-a-digit-prediction) · [Source · NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
+### Chapter 4 summary
+
+This chapter brings the earlier ideas together in a digit-classification workflow. It introduces MNIST and its 28 × 28 grayscale images, explains checking the image and label, scaling pixel values by 255 and flattening the pixels for a dense baseline. It distinguishes the predicted class from the checked target and shows how class probabilities can be used to calculate cross-entropy loss. The chapter closes with evaluation, confusion-matrix reasoning and a human-review rule for uncertain parcel decisions.
+
+The network receives consistently prepared pixels, not the checked label; the label is retained for training or evaluation. The predicted class and the probability assigned to the checked class answer different questions. A model update requires a new forward pass before its next prediction can be known. For uncertain or consequential decisions, a documented human-review process should provide the image and authority to correct or escalate the result.
 
 ## Activity A Clean the scan archive
 
@@ -368,6 +597,38 @@ Use the recorded outputs if you cannot open the platform. The two runs used the 
 
 [Platform credit · Daniel Smilkov and Shan Carter, TensorFlow Playground](https://github.com/tensorflow/playground) · [Apache 2.0](https://github.com/tensorflow/playground/blob/master/LICENSE)
 
+## Activity E Plan a Big Data pipeline
+
+*12–15 minutes*
+
+Daru must plan how three data flows reach staff, and Kurisu must decide what the first dashboard shows.
+
+**Goal** · Match data flows to the five Vs, processing modes and storage. Summarise and chart a measure sensibly. Apply data minimisation.
+
+**Preparation** · Use the three flows below. Five handling times in seconds are 2, 3, 3, 4 and 48. Daily clip rates are Mon 5%, Tue 6%, Wed 5%, Thu 14% and Fri 6%. A scanner setting was changed on Thursday morning. A scan record holds scan ID, the writer's full name, a photo of the parcel label with its destination address, the checked label and the pixel count.
+
+| Flow | Description |
+|---|---|
+| F1 Clip alerts | Each scan is checked as it is taken. Staff need a warning while the parcel is still at the scanner. |
+| F2 Nightly summary | A large archive of scans is summarised once a night for the manager's report. |
+| F3 Device and operator logs | JSON logs with optional fields and free-text operator notes arrive from every scanner. |
+
+### Task
+
+1. For each flow, name the V under most pressure and choose batch or stream processing.
+2. Suggest where to keep the raw scans and the F3 logs, and where to keep cleaned tables for reporting.
+3. Calculate the mean and median of the five handling times. Decide which to report and why.
+4. Choose a chart for the clip rates. Which type of analysis does Thursday call for, and what can the chart not prove?
+5. List the scan-record fields you would keep for the training table and say what you would do with the others.
+
+**Observation** · Record for each flow its V, processing mode and storage. Add the mean, the median, the chart type and the fields kept or removed.
+
+**Reflection** · Why might a team run both a stream alert and a nightly batch job on the same scans? Would replacing the writer's name with a code make the data anonymous?
+
+**Feedback** · Compare with [worked answer E](#worked-answer-for-e) on page 31. A tool name matters less than the job it does.
+
+**Record your reasoning** · Write one sentence defending your most expensive choice, for example using a stream where a batch job would do.
+
 ## Worked answers for A and B
 
 ### A Clean the scan archive
@@ -415,6 +676,27 @@ The changed bias moves the weighted sum from above zero to below zero. ReLU pres
 ### Module recap
 
 Check that the archive represents the intended users. Turn the image into consistent numerical features and keep the checked label separate. Use loss and its gradients to guide training. Choose settings with validation data, then check the fixed model on an independent test set. Give a human enough evidence and authority to correct uncertain decisions.
+
+## Worked answer for E
+
+### E Plan a Big Data pipeline
+
+| Flow | Main V | Processing | Storage idea |
+|---|---|---|---|
+| F1 Clip alerts | Velocity | Stream | Event stream feeding the alert service. Keep a copy for later analysis. |
+| F2 Nightly summary | Volume | Batch | Raw scans in object storage (a lake). Cleaned summary tables in a warehouse. |
+| F3 Device and operator logs | Variety | Batch, or stream if alerts need it | Raw logs in a lake or document database. Parse and validate before use. |
+
+| Step | Result |
+|---|---|
+| Mean | (2 + 3 + 3 + 4 + 48) ÷ 5 = 60 ÷ 5 = 12 s. |
+| Median | Sorted values 2, 3, 3, 4, 48. The middle value is 3 s. |
+| Which to report | Report both. The median shows the typical parcel and the gap to the mean flags the 48 s outlier, which should be investigated. |
+| Chart | A line chart of daily clip rate, because the values are time-ordered. Label the axis in per cent. Thursday is 14% against 5–6% on other days. |
+| Type of analysis | Diagnostic: why did the rate rise? The change in scanner setting is a lead, but the chart cannot prove the cause. Check other changes that day, the parcel mix and each scanner. |
+| Fields to keep | Keep scan ID, a writer ID code, the checked label and the pixel count. Do not copy the full name. Crop or mask the destination address, and keep the original photo under access control. |
+
+**Reflection** · A stream gives the quick alert. A nightly batch job recomputes accurate totals once late events have arrived. Replacing names with codes is pseudonymisation, not anonymisation: a key file or a combination of other fields could still identify a writer, so the data stay protected and a retention period still applies.
 
 ## Learning resources
 
@@ -507,6 +789,33 @@ Check that the archive represents the intended users. Turn the image into consis
 | **Volume** | Amount of data. |
 | **Weight** | Trainable multiplier that scales an input to a unit. |
 
+## Glossary: Big Data supplement
+
+| Term | Meaning in this guide |
+|---|---|
+| Anonymisation | Removing or altering data so that people can no longer reasonably be identified. |
+| Business intelligence (BI) | Tools and practice for turning data into reports and dashboards. |
+| Cloud computing | Renting storage and computing over the internet and paying for what is used. |
+| Consent | A person's freely given, informed agreement to a stated use of their data. |
+| Correlation | A measure of how two numbers move together. It does not show cause. |
+| Dashboard | A screen of key measures and charts for monitoring. |
+| Data lake | A store for raw data in many formats, with structure applied when data are read (schema on read). |
+| Data warehouse | A store of cleaned, structured tables organised for reporting (schema on write). |
+| Distributed file system | File storage that splits files into blocks and keeps copies on several machines, such as HDFS. |
+| ELT | Extract, load, transform: load raw data first and transform it inside the platform. |
+| ETL | Extract, transform, load: clean and reshape data before loading it. |
+| Event streaming | Publishing and processing a continuous flow of events, for example with Apache Kafka. |
+| GDPR | The EU General Data Protection Regulation, a widely cited data protection law. |
+| Hadoop | Open-source framework for distributed storage (HDFS) and processing (MapReduce). |
+| MapReduce | Programming model that processes pieces of data in parallel (map) and combines partial results (reduce). |
+| Mean and median | Mean is the sum divided by the count. Median is the middle value of the sorted data. |
+| NoSQL database | A database that does not rely on fixed tables, such as key-value, document, wide-column or graph stores. |
+| Outlier | A value far from the rest. It may be an error or an important case. |
+| Personal data | Information relating to an identifiable person. |
+| Pipeline | A series of stages that moves data from source to use. |
+| Pseudonymisation | Replacing direct identifiers with codes while a key or other fields still allow re-identification. |
+| Spark | Open-source engine for distributed batch and stream processing. |
+
 ## References and image credits
 
 ### Technical references
@@ -528,3 +837,10 @@ Check that the archive represents the intended users. Turn the image into consis
 - Instrument Serif · [SIL Open Font License](https://github.com/google/fonts/blob/main/ofl/instrumentserif/OFL.txt).
 
 Original teaching material and diagrams · Team ALEKSANDRIA · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Steins;Gate is the inspiration for this independent teaching resource.
+
+### Additional technical references
+
+- Apache Software Foundation · Hadoop HDFS design, Apache Spark and Apache Kafka introduction.
+- European Union (2016) · General Data Protection Regulation (EU) 2016/679.
+- Anscombe, F. J. (1973) · Graphs in Statistical Analysis, The American Statistician.
+- Team ALEKSANDRIA · Big Data chapter pages and Activity E, added in this revision.
