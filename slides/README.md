@@ -2,7 +2,7 @@
 
 The supplied final deck is `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), packaged with `ALEKSANDRIA_PPT_Improvement_Summary.docx` in `ALEKSANDRIA_Stage3_FinalPPT.zip`. The deck was inspected on 2 December 2026. Its title slide still says Stage 2 presentation; the Stage 3 package identifies it as the revised final deck.
 
-The binary is not yet uploaded to this branch. The [existing Stage 2 PPTX](Aleksandria_Stage2_PPT_V1.pptx) is the earlier repository version, not the final deck.
+**[Download the final Stage 3 PowerPoint](ALEKSANDRIA_PPT_Stage3.pptx).** The uploaded file is 11,552,041 bytes. The [earlier Stage 2 PPTX](Aleksandria_Stage2_PPT_V1.pptx) is retained for historical comparison.
 
 ## Final slide index
 
