@@ -135,12 +135,3 @@ The approved Stage 3 mini-lecture topic is **“How Does a Neural Network Learn 
 The final Markdown assignment package is `ALEKSANDRIA_Stage3_FinalMarkdown_Repository.zip`. It requires the complete source snapshot and assets, a readable full-content PDF, and a Word/PDF submission report identifying the snapshot date and actual commit, revisions, resource mapping, collaboration evidence, contributions and verification results. The separate guide/test bank, PPT and video assignments retain their own required files.
 
 See the [Stage 3 repository verification and resource map](project-management/stage3-repository-verification.md) for the current technical checks and remaining evidence.
-
-### Known limitations
-
-- The final Stage 3 Study Guide and Test Bank (PDF and Markdown) and corrected 43-slide PPTX are present. Their PDF and slide text has been checked for legacy Stage 2 labels; the final binary versions match the corrected files by Git blob hash. Full instructional consistency and classroom playback still require final team review.
-- The video guide records the revision before voice recordings; final audio and export metadata require confirmation against the actual files.
-- An independent learner trial of the optional game has not been documented in the repository.
-- The submission ZIP, rendered module PDF and final report must be checked together against the frozen commit. GitHub does not establish Lexue submission status.
-- Personal logs and private assessment evidence are kept outside the public learning repository.
-
