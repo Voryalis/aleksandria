@@ -1,12 +1,12 @@
-# ALEKSANDRIA — Stage 2 Content Map
+# ALEKSANDRIA — Module and reading map
 
-**Audience:** Beginners with basic high-school mathematics and no previous machine-learning or programming experience.
+**Stage 3 repository documentation · 2 December 2026**
+
+**Audience:** University beginners with basic high-school mathematics and general computer literacy. No previous machine-learning or programming experience is assumed.
 
 **Driving question:** How does a neural network learn to recognize a handwritten digit from data?
 
-**Scope decision:** We follow one example—handwritten-digit recognition—through data preparation, network prediction, training, and evaluation. The five V's introduce Big Data, with particular attention to volume, variety, and veracity. Detailed engineering of distributed databases, model architectures, and calculus derivations is outside this beginner module.
-
-## Measurable learning objectives
+## Learning objectives
 
 After studying the complete module, learners should be able to:
 
@@ -17,74 +17,31 @@ After studying the complete module, learners should be able to:
 5. Distinguish predictions, loss, gradients/backpropagation, and optimizer updates at a conceptual level.
 6. Explain why data quantity, quality, representativeness, and learning method affect results.
 
-## Chapter 1 — Big Data: from raw records to usable inputs
+## Recommended reading order
 
-**Current source:** [01-big-data.md](01-big-data.md).
+| Source | Main coverage |
+| --- | --- |
+| [Introduction](00-introduction.md) | Relationship between Big Data and Connectionist AI |
+| [Chapter 1 — Big Data](01-big-data.md) | Five Vs, data types, infrastructure and storage, industrial solutions, data analysis and ethics |
+| [Chapter 2 — Connectionist AI](02-connectionist-ai.md) | Connectionism, artificial neurons, activation functions, layers, architectures, applications and limitations; advanced extensions |
+| [Chapter 3 — How a neural network learns](03-neural-networks-learning.md) | Supervised examples, data splits, prediction, loss, gradients, backpropagation, optimizer updates and generalization |
+| [Chapter 4 — Handwritten-digit case study](04-case-study.md) | MNIST, image preparation, predictions, training, evaluation and practical limitations |
+| [Additional reference material](end-of-guide-information.md) | Consolidated overview, terminology and further reference material |
+| [References](../references.md) | Shared research sources |
 
-- **1.1 What counts as Big Data?** Working definition; the five V's: volume, velocity, variety, veracity, value; why scale alone does not guarantee usefulness.
-- **1.2 Data before learning.** Structured, semi-structured, and unstructured data; collection, storage, labels, and provenance; basic privacy considerations.
-- **1.3 Preparing a dataset.** Missing values, duplicates, incorrect labels, inconsistent representations, bias, and normalization; which changes are safe, and why training and test data must be kept separate.
-- **1.4 Trace one image.** An invented 2 × 2 grayscale digit fragment becomes an ordered vector of pixel values normalized to 0–1; attach a digit label.
-- **1.5 Learning check.** Diagnose a defective digit dataset and compute simple scaled values.
-- **Bridge to Chapter 2.** Prepared numbers are inputs; they do not determine predictions without a model.
+Read Chapters 1–4 in sequence. The digit example connects the numerical inputs introduced in the data preparation material to the prediction and training process. Detailed architecture and infrastructure extensions can be revisited after the core learning sequence.
 
-**Media plan:** Study guide: annotated preparation example + glossary; slides: raw-image → pixel grid → vector diagram; video tutorial 1: digit image, numeric pixels, label, and data-quality check.
+## Practice and teaching resources
 
-## Chapter 2 — Artificial neurons and connected networks
+- [Study Guide](../guide/Aleksandria_Stage2_Study_Guide.md): explanations, Activities A–D and worked answers.
+- [Test Bank](../guide/Aleksandria_Stage2_Test_Bank.md): true/false, multiple-choice and open-ended questions with answer keys.
+- [Classroom slides](../slides/Aleksandria_Stage2_PPT_V1.pptx).
+- [Video tutorial guide](../videos/Aleksandria_Stage2_VideoGuide.md): image preparation followed by neural-network training.
+- [Operation World Line](../interactive-learning/python-game/README.md): optional interactive practice.
+- [Resource mapping and verification status](../project-management/stage3-repository-verification.md).
 
-**Current source:** [02-connectionist-ai.md](02-connectionist-ai.md).
+These links identify available repository copies, not independently verified final Stage 3 exports. The voice-recognition mini-lecture is a separate application of connectionist learning; it does not replace the module's digit case study.
 
-- **2.1 A model that takes numbers as input.** Identify input features, weights, bias, weighted sum, and activation function.
-- **2.2 Worked neuron computation.** Calculate a weighted sum and ReLU activation by hand; change one parameter and recompute.
-- **2.3 Why use multiple neurons?** Input, hidden, and output layers; connections and learned numerical parameters; representational limitations of a single linear unit.
-- **2.4 A digit-prediction walkthrough.** An ordered pixel vector enters a small conceptual network; output scores are interpreted as predictions, not certain facts.
-- **2.5 Exercise and explained answers.** Calculation, layer labels, and misconceptions.
-- **Bridge to Chapter 3.** How training changes parameters is treated separately from using a trained network.
+## Scope and evidence
 
-**Media plan:** Study guide: worked numerical example + self-check; slides: labeled neuron and multilayer network; video tutorial 2: reuse the network drawing before showing training.
-
-## Chapter 3 — How a neural network learns
-
-**Current source:** [03-neural-networks-learning.md](03-neural-networks-learning.md).
-
-- **3.1 Supervised examples:** pixel vectors plus correct digit labels; training, validation, and test sets.
-- **3.2 Prediction versus expected answer:** a hypothetical model outputs scores for digit classes; distinguish a model output from a reference label.
-- **3.3 Loss:** a number measuring how a prediction differs from its target; select and explain a beginner-friendly loss example.
-- **3.4 Backpropagation:** calculate gradients describing how parameters affect loss (conceptual explanation, no calculus proof).
-- **3.5 Optimizer update:** use a gradient and learning rate to adjust weights; repeat over training examples.
-- **3.6 Limitations:** overfitting, biased samples, bad labels, and the difference between training performance and generalization.
-- **Learning check:** arrange training steps in order and correct the statement “backpropagation and updating weights are the same operation.”
-
-**Media plan:** Study guide: cycle with explained answer; slides: predict → compare → compute gradients → update; video tutorial 2: animated prediction, error, and parameter correction.
-
-## Chapter 4 — Case study: recognizing handwritten digits
-
-**Current source:** [04-case-study.md](04-case-study.md).
-
-- **4.1 The question and input:** identify a handwritten digit image and its known label.
-- **4.2 Preparation:** grayscale representation, scale, dimensions, flattening, and checking labels.
-- **4.3 Prediction:** display a hypothetical output for digits 0–9; distinguish a correct example from an incorrect example.
-- **4.4 Learning and evaluation:** connect error to repeated training; separate training examples from unseen evaluation examples.
-- **4.5 What changes the result?** Quantity vs quality, legibility, variation in handwriting, class balance, and task-specific data.
-- **4.6 Responsible use:** uncertainty, limitations, accessibility, and privacy where relevant.
-- **Final activity:** annotate a complete data → model → output → error → improvement diagram.
-
-**Media plan:** One recurring digit example appears in the study guide, slides, and two tutorials so their explanations can be checked against the same Markdown.
-
-## Stage 2 learning resources
-
-- [Study Guide v1.2](../guide/Aleksandria_Stage2_Study_Guide.md) · A beginner route, lab activities and worked answers.
-- [Test Bank v1.2](../guide/Aleksandria_Stage2_Test_Bank.md) · 46 questions linked to the guide.
-- [Operation World Line](../interactive-learning/python-game/) · Optional practice game.
-- **Review before merge:** Content Lead checks scope and consistency with the project plan; QA Lead verifies terminology, worked examples, source support, and beginner readability; CIO verifies relative links and structure.
-- **Production rule:** The study guide, slides, and tutorials must be adapted from the reviewed Markdown, not independently invented.
-
-## Main reference set
-
-- [IBM — What is Big Data?](https://www.ibm.com/think/topics/big-data)
-- [Google Machine Learning Crash Course — Datasets and their characteristics](https://developers.google.com/machine-learning/crash-course/overfitting/data-characteristics)
-- [Google Machine Learning Crash Course — Numerical-data normalization](https://developers.google.com/machine-learning/crash-course/numerical-data/normalization)
-- [Google Machine Learning Crash Course — Neural networks](https://developers.google.com/machine-learning/crash-course/neural-networks)
-- [Michael Nielsen — Neural Networks and Deep Learning](https://neuralnetworksanddeeplearning.com/)
-
-All toy pixel grids, arithmetic, and activities in these draft chapters are original illustrative examples, not measurements of a trained digit-recognition system.
+The module uses simplified illustrative examples; consult the individual chapters for example disclosures and source attribution. The [archived practice questions](archive/legacy-practice-questions.md) are historical material, not part of the recommended route.
