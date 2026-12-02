@@ -76,7 +76,7 @@ The probabilities and weight update are separate illustrations. The video suppli
 | 01 | Activity C, pp. 37-38, especially step 1 | [Chapter 4 §§4.2-4.3](../docs/04-case-study.md#42-meet-the-mnist-dataset) · MNIST and preparing the image | Slides 17 and 25-26 for image preparation. Slides 39-40 for the clipped parcel scan. |
 | 02 | Activity C, pp. 37-38, especially steps 2-3 and the held-out question | [Chapter 3 §§3.2-3.6](../docs/03-neural-networks-learning.md#32-a-prediction-is-not-the-correct-answer) · prediction through evaluation. [Chapter 4 §§4.4-4.7](../docs/04-case-study.md#44-how-the-network-makes-a-prediction) · digit case study. | Slides 28-29 and 31-34 for prediction, loss, training, and evaluation. |
 
-[Available Study Guide, Activity C](../guide/Aleksandria_Stage2_Study_Guide.md#activity-c-trace-a-digit-prediction) · [Available Stage 2 slides, PPTX](../slides/Aleksandria_Stage2_PPT_V1.pptx)
+[Final Study Guide PDF](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf) · [Final Stage 3 PPTX](../slides/ALEKSANDRIA_PPT_Stage3.pptx) · [Final slide index](../slides/README.md)
 
 The page and slide references in the table describe the recorded Stage 2 revision. Check their numbering against any later exported versions.
 
