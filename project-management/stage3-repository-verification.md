@@ -32,11 +32,11 @@ Resource copies: [Final Study Guide PDF](../guide/ALEKSANDRIA_Stage3_Study_Guide
 
 ## Uploaded Stage 3 resource files
 
-Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. Superseded Stage 2 PDF/PPTX exports and the provisional slide outline are removed from the current learning tree; their original versions remain accessible in Git history. The Stage 3 guide Markdown is updated with the revised PDF content and Activity E. The Test Bank Markdown preserves all 46 verified questions and answers. The corrected Test Bank PDF has updated guide page references. The 36-page Study Guide PDF has corrected title, roadmap and footers; duplicate internal PDF objects were removed losslessly, and text and rendered pages were checked against the corrected full-size PDF.
+Branch snapshot [cfb47f5](https://github.com/Voryalis/aleksandria/commit/cfb47f5e84d0562f70fbb69b1687c10d811d84a4) contains the corrected 36-page Study Guide PDF (2,162,702 bytes), 16-page Test Bank PDF (655,847 bytes), and 43-slide PPTX (11,699,618 bytes). Git blob SHA-1 hashes for all three match the locally checked corrected files. Text extraction confirms no remaining Stage 2 labels in the two PDFs or slide text; slides 1 and 43 show Stage 3. The final guide and test bank also have Stage 3 Markdown copies, with expanded guide coverage and Activity E and the retained 46-question test bank. Previous versions remain available in Git history. The final submission snapshot must be recorded after review and merge.
 
 ## Repository cleanup
 
-Removed the superseded Stage 2 Study Guide PDF and PPTX, the provisional Stage 1 slide outline and the unrelated Ancient Greece presentation from the current tree. The [pre-cleanup baseline](https://github.com/Voryalis/aleksandria/tree/118a2afb962a20283127e8624995535790e14f35) retains them for development evidence. The final PPTX, guide PDF, test bank in both formats, core chapters and required supporting assets remain.
+Removed the superseded Stage 2 Study Guide PDF and PPTX, the provisional Stage 1 slide outline and the unrelated Ancient Greece presentation from the current tree. The [pre-cleanup baseline](https://github.com/Voryalis/aleksandria/tree/118a2afb962a20283127e8624995535790e14f35) retains them for development evidence. The final PPTX, guide and test bank in both PDF and Markdown formats, core chapters and supporting assets remain.
 
 ## Development evidence
 
@@ -54,9 +54,9 @@ The Stage 3 submission report needs selected light-theme screenshots or readable
 | --- | --- |
 | Existing repository and Git history retained | Confirmed |
 | Root folders and core Markdown files present | Confirmed from recursive tree |
-| Existing guide, test bank, slides, video documentation, game source and assets | Confirmed from tree; binary content and execution not re-tested |
+| Final guide, test bank, slides, video documentation, game source and assets | Confirmed from tree; corrected PDF/PPTX hashes and internal labels checked; game execution and presentation playback not re-tested |
 | Chapter map matches major actual headings | Checked |
-| Final Stage 3 content matches guide, test bank, slides and videos | Guide, test bank and PPTX uploaded; full comparison and video checks pending |
+| Final Stage 3 resource versions | Corrected guide and test bank PDFs, their Markdown versions and corrected PPTX present; full chapter-to-resource comparison and video checks pending |
 | Actual final video playback/audio and game learner trial | Not re-tested |
 | Full local link/image and reference checks | Pending full snapshot inspection |
 | Complete rendered Markdown PDF matches source | Pending |

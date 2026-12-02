@@ -1,8 +1,8 @@
 # Classroom slides — Stage 3
 
-The supplied final deck is `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), packaged with `ALEKSANDRIA_PPT_Improvement_Summary.docx` in `ALEKSANDRIA_Stage3_FinalPPT.zip`. The deck was inspected on 2 December 2026. Its title slide still says Stage 2 presentation; the Stage 3 package identifies it as the revised final deck.
+The supplied final deck is `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), packaged with `ALEKSANDRIA_PPT_Improvement_Summary.docx` in `ALEKSANDRIA_Stage3_FinalPPT.zip`. The deck was inspected on 2 December 2026. The corrected uploaded deck identifies itself as Stage 3 on slides 1 and 43. The slide XML was inspected and the uploaded Git blob hash matches the corrected local deck.
 
-**[Download the final Stage 3 PowerPoint](ALEKSANDRIA_PPT_Stage3.pptx).** The uploaded file is 11,552,041 bytes. The [earlier Stage 2 PPTX](https://github.com/Voryalis/aleksandria/blob/118a2afb962a20283127e8624995535790e14f35/slides/Aleksandria_Stage2_PPT_V1.pptx) is available in Git history for historical comparison.
+**[Download the final Stage 3 PowerPoint](ALEKSANDRIA_PPT_Stage3.pptx).** The uploaded file is 11,699,618 bytes. The [earlier Stage 2 PPTX](https://github.com/Voryalis/aleksandria/blob/118a2afb962a20283127e8624995535790e14f35/slides/Aleksandria_Stage2_PPT_V1.pptx) is available in Git history for historical comparison.
 
 ## Final slide index
 
@@ -23,4 +23,4 @@ The supplied final deck is `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), packaged w
 
 The supplied improvement summary records nine changes, including clearer prerequisites and roadmap (3), earlier Big Data coverage (4–13), definitions of bias and ReLU (16), corrected digit scores (24–25), gradient and backpropagation definitions (29), activity debriefs (10–11, 30–31, 33–34), readability and visual improvements, and resource connections (42).
 
-The inspected deck confirms 43 slides and the revised teaching sequence. Full-screen playback, visual rendering and final reference page numbers have not been independently tested. Slide 42 refers to Study Guide v1.2; check its references against the supplied 36-page final guide.
+The inspected deck confirms 43 slides and the revised teaching sequence. Full-screen playback, visual rendering and final reference page numbers have not been independently tested. Slide 42 references Study Guide v1.2; the version number remains 1.2 in the Stage 3 guide. Check all cited page references during final classroom review.

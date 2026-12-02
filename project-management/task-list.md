@@ -2,7 +2,7 @@
 
 **Module:** Big Data & Connectionist AI  
 **Repository:** https://github.com/Voryalis/aleksandria  
-**Updated:** 7 November 2026 (Stage 2 checkpoint)  
+**Updated:** 2 December 2026 (Stage 3 repository finalization; earlier Stage 2 checkpoint retained below)  
 **Coordinator:** Aleksandr (@destra825) · **Repository / submission lead:** Kamran (@Voryalis)
 
 This register supersedes the obsolete Stage 1-only task statuses previously in this file. Git history retains the earlier planning snapshot. It separates **file existence**, **quality checks**, and **actual Lexue submission**, because a closed GitHub Issue is not evidence of a successful submission.
@@ -98,8 +98,8 @@ See the [Stage 3 verification and mapping record](stage3-repository-verification
 
 | Task | Lead / coordination | Status |
 | --- | --- | --- |
-| Final README and navigation | CIO | Revised on review branch; merge pending |
-| Final Markdown content and cross-resource consistency | Content and QA leads | Final guide, test bank and PPT uploaded; Markdown reconciliation still required |
+| Final README and navigation | CIO | Final resource links, labels and cleanup complete on PR #97; merge pending |
+| Final Markdown content and cross-resource consistency | Content and QA leads | Final guide and test bank PDFs and synchronized Markdown plus corrected PPTX uploaded; cross-resource QA pending |
 | Final resource map | CIO with resource leads | Updated against supplied 36-page guide and 43-slide PPT; final videos not verified |
 | Final revision summary and evidence | CIO with all leads | Guide and PPT improvement summaries supplied; raw peer-review files not included in the supplied ZIPs |
 | Complete source snapshot, PDF and Word/PDF report | CIO and CEO | Final package not verified |
@@ -111,7 +111,7 @@ See the [Stage 3 verification and mapping record](stage3-repository-verification
 | --- | --- | --- |
 | Final Study Guide — Content Lead | `ALEKSANDRIA_Stage3_FinalStudyGuide_TestBank.zip`: `ALEKSANDRIA_Stage3_Study_Guide.pdf` (36 pages), improvement summary DOCX | [Final PDF uploaded](../guide/ALEKSANDRIA_Stage3_Study_Guide.pdf); [Synchronized Markdown](../guide/ALEKSANDRIA_Stage3_Study_Guide.md); expanded Big Data coverage, chapter summaries and Activity E. Stage 3 title, roadmap and footers corrected; version 1.2 retained. |
 | Test Bank — Content Lead | Same ZIP: `ALEKSANDRIA_Stage3_Test_Bank.pdf` (16 pages, 46 questions) | [PDF uploaded](../guide/ALEKSANDRIA_Stage3_Test_Bank.pdf); [Synchronized Markdown](../guide/ALEKSANDRIA_Stage3_Test_Bank.md); all 46 questions and answers match the supplied PDF. PDF guide page references and Stage 3 labels corrected. Editable Word copy absent from supplied ZIP. |
-| Final PPT — Visual Design Lead | `ALEKSANDRIA_Stage3_FinalPPT.zip`: `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), PPT improvement summary DOCX | Received; slide text inspected. See [final slide index](../slides/README.md). Cover still says Stage 2. [Final PPTX uploaded](../slides/ALEKSANDRIA_PPT_Stage3.pptx); internal title label still requires correction. |
+| Final PPT — Visual Design Lead | `ALEKSANDRIA_Stage3_FinalPPT.zip`: `ALEKSANDRIA_PPT_Stage3.pptx` (43 slides), PPT improvement summary DOCX | Received; slide text inspected. See [final slide index](../slides/README.md). [Corrected final PPTX uploaded](../slides/ALEKSANDRIA_PPT_Stage3.pptx); slides 1 and 43 show Stage 3. File hash and slide text checked. |
 | Peer-review response | Both improvement summaries describe feedback and before/after changes; guide identifies PikaByte and teacher feedback | Revision evidence received; separate original peer-review document not present in the two ZIPs. |
 | Optional game | Revised source, tests, launchers, assets and background music in guide ZIP | Received; not executed in this review. Repository copy differs. |
 | Final videos | No Stage 3 MP4s supplied in these ZIPs | Pending verification |
