@@ -33,14 +33,14 @@ Read Chapters 1–4 in sequence. The digit example connects the numerical inputs
 
 ## Practice and teaching resources
 
-- [Study Guide](../guide/Aleksandria_Stage2_Study_Guide.md): explanations, Activities A–D and worked answers.
-- [Test Bank](../guide/Aleksandria_Stage2_Test_Bank.md): true/false, multiple-choice and open-ended questions with answer keys.
-- [Classroom slides](../slides/Aleksandria_Stage2_PPT_V1.pptx).
+- [Final Study Guide PDF](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf): explanations, Activities A–E and review material.
+- [Final Test Bank PDF](../guide/Aleksandria_Stage2_Test_Bank.pdf): true/false, multiple-choice and open-ended questions with answer keys.
+- [Final classroom slides](../slides/ALEKSANDRIA_PPT_Stage3.pptx) and [slide index](../slides/README.md).
 - [Video tutorial guide](../videos/Aleksandria_Stage2_VideoGuide.md): image preparation followed by neural-network training.
 - [Operation World Line](../interactive-learning/python-game/README.md): optional interactive practice.
 - [Resource mapping and verification status](../project-management/stage3-repository-verification.md).
 
-These links identify available repository copies, not independently verified final Stage 3 exports. The voice-recognition mini-lecture is a separate application of connectionist learning; it does not replace the module's digit case study.
+The uploaded guide, test bank and PPTX are the Stage 3 package copies. Full cross-resource verification and final video checks remain outstanding. The voice-recognition mini-lecture is a separate application of connectionist learning; it does not replace the module's digit case study.
 
 ## Scope and evidence
 
