@@ -18,17 +18,21 @@ This is a technical review record, not the complete assessment submission report
 
 ## Resource mapping
 
-The mapping below describes available repository materials. It must be reconciled with the actual final Stage 3 exports before assessment. Slide themes are provisional; precise final slide numbers are not verified.
+The mapping uses the supplied Stage 3 guide and slide index and the retained test bank. Full content consistency and final video verification remain outstanding.
 
 | Markdown source | Study Guide / Test Bank | Slides | Video |
 | --- | --- | --- | --- |
-| [Chapter 1](../docs/01-big-data.md): five Vs, formats, infrastructure, processing, ethics | Big Data; Prepare the scan archive; Activity A; Q41, Q45 (related ethics) | Big Data and preparation themes | Video 01: pixel preparation and data quality; infrastructure and industry not selected |
-| [Chapter 2](../docs/02-connectionist-ai.md): artificial neurons, layers, architecture, limitations | Artificial neurons; How layers make a prediction; Activity B; Q42, Q44 | Neuron and network diagrams | Video 02: network prediction; advanced architecture not selected |
-| [Chapter 3](../docs/03-neural-networks-learning.md): prediction, loss, gradients, optimizer, generalization | Training and evaluation; Gradient descent; Activities C/D; Q43 | Training cycle and evaluation | Video 02: prediction, loss, gradients, update and held-out examples |
-| [Chapter 4](../docs/04-case-study.md): digit preparation, prediction and evaluation | Handwritten-digit recognition; Activity C; Q46 | Digit preparation and prediction | Videos 01 and 02 |
+| [Chapter 1](../docs/01-big-data.md): five Vs, formats, infrastructure, processing, ethics | Big Data; Prepare the scan archive; Activity A; Q41, Q45 (related ethics) | Slides 4–13 (Big Data, quality, visualization, privacy) | Video 01: pixel preparation and data quality; infrastructure and industry not selected |
+| [Chapter 2](../docs/02-connectionist-ai.md): artificial neurons, layers, architecture, limitations | Artificial neurons; How layers make a prediction; Activity B; Q42, Q44 | Slides 14–23, 40–41 (neurons, filters, architectures) | Video 02: network prediction; advanced architecture not selected |
+| [Chapter 3](../docs/03-neural-networks-learning.md): prediction, loss, gradients, optimizer, generalization | Training and evaluation; Gradient descent; Activities C/D; Q43 | Slides 24–34 (prediction, loss, training, data splits) | Video 02: prediction, loss, gradients, update and held-out examples |
+| [Chapter 4](../docs/04-case-study.md): digit preparation, prediction and evaluation | Handwritten-digit recognition; Activity C; Q46 | Slides 22–39 (digit preparation, prediction, evaluation) | Videos 01 and 02 |
 | [Additional reference](../docs/end-of-guide-information.md) | Glossary and review | Supplementary reference, not mapped slide-by-slide | Not selected as a separate video |
 
-Resource copies: [Study Guide](../guide/Aleksandria_Stage2_Study_Guide.md), [Test Bank](../guide/Aleksandria_Stage2_Test_Bank.md), [PPTX](../slides/Aleksandria_Stage2_PPT_V1.pptx), [video guide](../videos/Aleksandria_Stage2_VideoGuide.md). The optional [game](../interactive-learning/python-game/README.md) reinforces data preparation, prediction and training.
+Resource copies: [Final Study Guide](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf), [Final Test Bank](../guide/Aleksandria_Stage2_Test_Bank.pdf), [Final PPTX](../slides/ALEKSANDRIA_PPT_Stage3.pptx), [video guide](../videos/Aleksandria_Stage2_VideoGuide.md). The optional [game](../interactive-learning/python-game/README.md) reinforces data preparation, prediction and training.
+
+## Uploaded Stage 3 resource files
+
+Branch snapshot [bea27fa](https://github.com/Voryalis/aleksandria/commit/bea27faba09c507ccec8e72ef4356c304a6b1aef) contains the final guide PDF (9,054,942 bytes), test bank PDF (491,084 bytes) and PPTX (11,552,041 bytes). File presence and sizes verified from the Git tree; this is not a new binary rendering or playback check. The original Stage 2 files remain in history and on the branch.
 
 ## Development evidence
 
@@ -48,7 +52,7 @@ The Stage 3 submission report needs selected light-theme screenshots or readable
 | Root folders and core Markdown files present | Confirmed from recursive tree |
 | Existing guide, test bank, slides, video documentation, game source and assets | Confirmed from tree; binary content and execution not re-tested |
 | Chapter map matches major actual headings | Checked |
-| Final Stage 3 content matches guide, test bank, slides and videos | Not established; obtain final files and compare |
+| Final Stage 3 content matches guide, test bank, slides and videos | Guide, test bank and PPTX uploaded; full comparison and video checks pending |
 | Actual final video playback/audio and game learner trial | Not re-tested |
 | Full local link/image and reference checks | Pending full snapshot inspection |
 | Complete rendered Markdown PDF matches source | Pending |
