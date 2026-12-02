@@ -29,7 +29,7 @@ Learners should be able to:
 | Resource | Location | Contents |
 | --- | --- | --- |
 | Shared Markdown content (repository copy) | [Module map](docs/chapters.md) | Introduction, four chapters, and additional learning material |
-| Final Study Guide — Stage 3 | [PDF](guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf) · [Markdown](guide/ALEKSANDRIA_Stage3_Study_Guide.md) | 36 pages, expanded Big Data coverage, Activities A–E and review material |
+| Final Study Guide — Stage 3 | [PDF](guide/ALEKSANDRIA_Stage3_Study_Guide.pdf) · [Markdown](guide/ALEKSANDRIA_Stage3_Study_Guide.md) | 36 pages, expanded Big Data coverage, Activities A–E and review material |
 | Final Test Bank — Stage 3 package | [PDF](guide/ALEKSANDRIA_Stage3_Test_Bank.pdf) · [Markdown](guide/ALEKSANDRIA_Stage3_Test_Bank.md) | 46 questions: 20 true/false, 20 multiple-choice and 6 open-ended; retained from Stage 2 |
 | Final PPT Slides — Stage 3 | [PowerPoint](slides/ALEKSANDRIA_PPT_Stage3.pptx) · [Slide index](slides/README.md) | Revised 43-slide teaching deck |
 | Video Tutorials | [Video Guide](videos/Aleksandria_Stage2_VideoGuide.md) · [Storyboards and video plan](videos/) | Two visual novel tutorials on preparing digit images and training a neural network. MP4s are stored in the [team video folder](https://drive.google.com/drive/folders/1HiRhWs-aYyQZ593uUMG1T8ILDS31R6ww) and submitted separately through Lexue. |
@@ -138,7 +138,7 @@ See the [Stage 3 repository verification and resource map](project-management/st
 
 ### Known limitations
 
-- The final guide, test bank PDF and PPTX have been uploaded to the Stage 3 review branch. The Test Bank labels and guide page references have been corrected; the guide PDF and PPTX still contain legacy internal labels pending replacement with the corrected binaries.
+- The final guide, test bank PDF and PPTX have been uploaded to the Stage 3 review branch. The Test Bank labels and guide page references have been corrected; the guide PDF labels are corrected; the PPTX still contains legacy labels pending replacement with the corrected binary.
 - The video guide records the revision before voice recordings; final audio and export metadata require confirmation against the actual files.
 - An independent learner trial of the optional game has not been documented in the repository.
 - The submission ZIP, rendered module PDF and final report must be checked together against the frozen commit. GitHub does not establish Lexue submission status.

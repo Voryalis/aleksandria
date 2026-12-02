@@ -33,7 +33,7 @@ Read Chapters 1–4 in sequence. The digit example connects the numerical inputs
 
 ## Practice and teaching resources
 
-- [Final Study Guide PDF](../guide/ALEKSANDRIA_Study_Guide_3%20stage.pdf) · [Markdown](../guide/ALEKSANDRIA_Stage3_Study_Guide.md): explanations, Activities A–E and review material.
+- [Final Study Guide PDF](../guide/ALEKSANDRIA_Stage3_Study_Guide.pdf) · [Markdown](../guide/ALEKSANDRIA_Stage3_Study_Guide.md): explanations, Activities A–E and review material.
 - [Final Test Bank PDF](../guide/ALEKSANDRIA_Stage3_Test_Bank.pdf) · [Markdown](../guide/ALEKSANDRIA_Stage3_Test_Bank.md): true/false, multiple-choice and open-ended questions with answer keys.
 - [Final classroom slides](../slides/ALEKSANDRIA_PPT_Stage3.pptx) and [slide index](../slides/README.md).
 - [Video tutorial guide](../videos/Aleksandria_Stage2_VideoGuide.md): image preparation followed by neural-network training.
