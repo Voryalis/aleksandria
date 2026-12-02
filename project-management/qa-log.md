@@ -433,7 +433,7 @@ Both submissions have been accepted into the repository as foundations for furth
 - assets/visual-style-guide.md
 - assets/diagrams/neural-network.svg
 - assets/diagrams/data-to-ai-workflow.svg
-- slides/slide-outline.md
+- [Stage 1 slide outline](https://github.com/Voryalis/aleksandria/blob/118a2afb962a20283127e8624995535790e14f35/slides/slide-outline.md) (historical snapshot)
 
 ### Results
 
